@@ -1,4 +1,4 @@
-// Turns src/ into one self-contained page: dist/index.html
+// Turns src/ into one self-contained page: dist/index.html, copied to index.html
 import { build } from 'esbuild'; import { readFileSync as R, writeFileSync as W, mkdirSync } from 'node:fs'; import { feature } from 'topojson-client';
 const t = JSON.parse(R('node_modules/world-atlas/land-50m.json')), f = feature(t, t.objects.land), polys = (f.features || [f]).flatMap(q => q.geometry.type === 'Polygon' ? [q.geometry.coordinates] : q.geometry.coordinates);
 // cut shapes that cross the date line, and close Antarctica round the pole
@@ -10,4 +10,6 @@ const out = polys.flatMap(unwrap).map(p => p.filter((r, i) => area(r) > (i ? .3 
 W('src/land.json', JSON.stringify(out)); console.log('polys', out.length, 'pts', out.flat(2).length);
 const r = await build({ entryPoints: ['src/main.js'], bundle: true, minify: true, format: 'iife', write: false, loader: { '.txt': 'text' } });
 mkdirSync('dist', { recursive: true }); W('dist/window-seat.html', R('src/page.html', 'utf8').replace('<body class="map">', '') + '<script>document.body.className="map"</script><script>' + r.outputFiles[0].text.replaceAll('</script', '<\\/script') + '</script>\n');
-W('dist/index.html', '<!doctype html><html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>[hidden]{display:none!important}</style>' + R('dist/window-seat.html', 'utf8'));
+const full = '<!doctype html><html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>[hidden]{display:none!important}</style>' + R('dist/window-seat.html', 'utf8');
+// the copy in the project root is the one GitHub Pages shows
+for (const f of ['dist/index.html', 'index.html']) W(f, full);

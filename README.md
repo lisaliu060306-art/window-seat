@@ -2,6 +2,8 @@
 
 **A painted 3D map of the world, for anyone who can't travel it yet.**
 
+**[Open Window Seat](https://lisaliu060306-art.github.io/window-seat/)**
+
 Window Seat puts 503 landmarks and natural wonders at their real locations on an illustrated map. Pick one and it opens like a short film. Then you can walk around, change the time of day, or step into one of 162 grand halls. It runs in the browser, and every scene is drawn by code.
 
 ![The world map](docs/map.jpg)
@@ -35,19 +37,15 @@ Then open http://localhost:3000.
 | Command | What it does |
 |---|---|
 | `npm start` | Builds the page and serves it locally |
-| `npm run build` | Writes one self-contained page to `dist/index.html` |
+| `npm run build` | Writes one self-contained page to `index.html` |
 | `npm test` | Builds all 503 landmark models and fails if any break |
 | `npm run check` | Lists which country each coordinate falls in, to catch typos |
 
 ## Put it online
 
-The workflow in `.github/workflows/deploy.yml` publishes the site to GitHub Pages.
+GitHub Pages shows the `index.html` in the project root. In **Settings**, then **Pages**, set **Source** to **Deploy from a branch**, with `main` and `/ (root)`.
 
-1. On GitHub, open **Settings**, then **Pages**.
-2. Under **Source**, choose **GitHub Actions**.
-3. Open the **Actions** tab, choose the workflow and press **Run workflow**.
-
-After that, every push to `main` updates the site.
+After changing anything in `src/`, run `npm run build` and commit the new `index.html` along with your changes. The site updates a minute or two after you push.
 
 ## Add a place
 
