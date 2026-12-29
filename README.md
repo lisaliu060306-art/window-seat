@@ -4,7 +4,10 @@
 
 <h1>Window Seat</h1>
 
-<b>A painted 3D map of the world, for anyone who can't travel it yet.</b>
+<b>A painted 3D map of the world, for anyone who can't travel it yet.
+
+Try it here: https://lisaliu060306-art.github.io/window-seat
+</b>
 
 503 places at their real locations. 162 grand halls to step into.<br>Every scene is drawn by code.
 
