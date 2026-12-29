@@ -1,0 +1,503 @@
+*Eiffel Tower|Paris, France|48.858,2.294|lat:c=#8a6248|gtbu|Built for the 1889 World's Fair and first meant to stand for only 20 years.|It is repainted by hand about every seven years.
+Arc de Triomphe|Paris, France|48.874,2.295|arch:c=#e0cfae|cbt|Napoleon ordered it in 1806 after his victory at Austerlitz.|Twelve avenues meet around it in the shape of a star.
+*Louvre Pyramid|Paris, France|48.861,2.336|mod:s=glass|cb|The glass pyramid by I. M. Pei opened in 1989.|The palace behind it began as a fortress in the 12th century.
+Notre-Dame de Paris|Paris, France|48.853,2.350|cath:t=2,c=#dccba8,r=#66707c|cbwt|Building began in 1163 and took nearly two centuries.|It reopened in December 2024 after the 2019 fire.
+Sacré-Cœur|Paris, France|48.887,2.343|dome:c=#f3ede0,d=#f3ede0,w=5|gbt|It crowns Montmartre, the highest natural point in Paris.|Its stone whitens when rain washes it.
+*Palace of Versailles|Versailles, France|48.805,2.120|pal:c=#e8c98e,r=#6d7a88,f=1|gtu|Louis XIV moved the French court here in 1682.|The Hall of Mirrors holds 357 mirrors.
+*Mont-Saint-Michel|Normandy, France|48.636,-1.511|perch:c=#cbb898,r=#6b6f7a,h=5,b=abbey|i|At high tide the sea can surround the whole island.|An abbey has stood on the rock for over a thousand years.
+Château de Chambord|Loire Valley, France|47.616,1.517|castle:n=6,c=#eee2c6,r=#5b6675|gtw|King Francis I began it in 1519 as a hunting lodge.|Two spiral stairs wind around each other and never meet.
+Pont du Gard|Provence, France|43.947,4.535|bridge:s=aqua,c=#d9b983|gwt|This Roman aqueduct bridge has three tiers of arches.|It once carried water to the city of Nîmes.
+Lavender of Valensole|Provence, France|43.837,5.984|grove:s=lavender|ghy|The fields usually bloom from mid June to mid July.|Honey and almonds are grown beside the lavender.
+Carcassonne|Occitanie, France|43.206,2.364|castle:n=9,c=#d3b988,r=#6f7683|gty|Two rings of walls guard the medieval city.|It has 52 towers.
+Mont Blanc|Chamonix, France|45.833,6.865|mount:h=15,c=#8a93a5,sn=1|sfm|It is the highest mountain in the Alps.|The first recorded climb was in 1786.
+Étretat Cliffs|Normandy, France|49.707,0.194|fjord:s=arch,c=#f2ead6|w|Waves cut these arches out of white chalk.|Claude Monet painted them again and again.
+Palais des Papes|Avignon, France|43.951,4.808|castle:n=5,c=#dfc698,r=#dfc698|cbyw|Popes lived in Avignon for much of the 14th century.|It is one of Europe's largest Gothic palaces.
+Dune of Pilat|Arcachon, France|44.590,-1.213|dunes:c=#efd9a4|wf|It is the tallest sand dune in Europe.|The dune slowly swallows the pine forest behind it.
+*Big Ben|London, England|51.501,-0.125|camp:c=#d9b46e,r=#59636b,clk=1,h=11,hall=1|cbw|Big Ben is really the name of the great bell inside.|The clock tower was finished in 1859.
+*Tower Bridge|London, England|51.505,-0.075|bridge:s=tower,c=#d8c8a6,d=#5d9cc0|cbw|Its roadway still lifts to let tall ships through.|It opened in 1894.
+London Eye|London, England|51.503,-0.120|mod:s=wheel|cbw|One turn takes about 30 minutes.|Its 32 capsules stand for the 32 London boroughs.
+St Paul's Cathedral|London, England|51.514,-0.098|dome:c=#e4dcc8,d=#7f8f97,w=8|cb|Christopher Wren designed it after the Great Fire of 1666.|A whisper on one side of the dome can be heard on the other.
+Buckingham Palace|London, England|51.501,-0.142|pal:c=#e9dfc6,r=#8b8e90,w=10|gt|It has 775 rooms.|A special flag shows when the monarch is home.
+*Stonehenge|Wiltshire, England|51.179,-1.826|stones:s=ring|gh|The large stones went up around 2500 BC.|The ring lines up with sunrise on the summer solstice.
+Roman Baths|Bath, England|51.381,-2.360|ruin:c=#d8b67a,pool=1|gbt|Hot spring water still flows here every day.|The Romans built a temple and baths beside the spring.
+Durdle Door|Dorset, England|50.621,-2.277|fjord:s=arch,c=#e8d8b0|w|The sea carved this arch through limestone.|It sits on the Jurassic Coast, known for its fossils.
+Hadrian's Wall|Northumberland, England|55.003,-2.331|wall:c=#a9a48f|gh|Roman soldiers began it in AD 122.|It ran 73 miles from coast to coast.
+*Edinburgh Castle|Edinburgh, Scotland|55.949,-3.200|perch:c=#a9977d,r=#5d6470,h=3.5,b=fort|gbt|The castle sits on an extinct volcano.|A gun is fired at one o'clock most days.
+Eilean Donan Castle|Highlands, Scotland|57.274,-5.516|castle:n=3,c=#9c8f7e,r=#5e5d63|iwm|Three sea lochs meet around its little island.|It lay in ruins for about 200 years before being rebuilt.
+Old Man of Storr|Isle of Skye, Scotland|57.507,-6.183|canyon:s=rock,c=#6e7a68|ghm|The pinnacle was left by an ancient landslide.|It stands about 50 metres tall.
+Conwy Castle|Conwy, Wales|53.280,-3.826|castle:n=8,c=#9d9486,r=#9d9486|gwh|Edward I built it in just a few years in the 1280s.|Eight huge round towers guard the river.
+Giant's Causeway|Antrim, Northern Ireland|55.241,-6.512|fjord:s=cause,c=#6b665f|w|Cooling lava cracked into about 40,000 stone columns.|Legend says a giant built it to reach Scotland.
+*Cliffs of Moher|County Clare, Ireland|52.972,-9.427|fjord:s=cliffs,c=#7d7a63|w|The cliffs rise as high as 214 metres.|Puffins nest here in spring and summer.
+Skellig Michael|County Kerry, Ireland|51.771,-10.540|perch:c=#a5a194,r=#8b8b82,h=8,b=huts|i|Monks lived in stone huts near the top.|About 600 stone steps climb the rock.
+*Sagrada Família|Barcelona, Spain|41.404,2.174|cath:sp=10,c=#d8b27e|cbt|Antoni Gaudí worked on it until his death in 1926.|Its pillars branch like a stone forest.
+Park Güell|Barcelona, Spain|41.414,2.153|vill:c=#e8c48a/#f2dfb8,d=#4aa0b0,n=7|gtp|Gaudí covered it in broken-tile mosaics.|It was planned as a housing estate that never sold.
+*Alhambra|Granada, Spain|37.176,-3.588|castle:n=6,c=#d08e62,r=#b9694a|gymb|Its name comes from Arabic for "the red one".|The Nasrid sultans filled it with fountains and carved plaster.
+Mosque-Cathedral of Córdoba|Córdoba, Spain|37.879,-4.779|mosque:m=1,c=#e0bf86,d=#c97b55|cbw|Hundreds of red and white arches fill the hall.|A cathedral was built inside the mosque in the 1500s.
+Plaza de España|Seville, Spain|37.377,-5.987|pal:c=#c8764a,r=#8d5a44,f=1,cu=1|cpu|It was built for the 1929 Ibero-American Exposition.|Tiled benches show the provinces of Spain.
+Alcázar of Segovia|Segovia, Spain|40.953,-4.133|perch:c=#e3cb9b,r=#53617a,h=3.5,b=fort|gth|It rises on a crag shaped like a ship's bow.|It has been a fortress, palace, prison and military school.
+Guggenheim Bilbao|Bilbao, Spain|43.269,-2.934|mod:s=blob|cbw|Frank Gehry clad it in thin titanium sheets.|A giant spider sculpture stands outside.
+Aqueduct of Segovia|Segovia, Spain|40.948,-4.118|bridge:s=aqua,c=#cdb58e|cbh|The Romans built it without mortar.|It has more than 160 arches.
+Teide|Tenerife, Spain|28.272,-16.642|mount:h=12,c=#9a6b52,sn=.3|dm|It is the highest peak in Spain.|Clouds often gather below the summit.
+Ronda|Andalusia, Spain|36.741,-5.166|bridge:s=gorge,c=#cfae7a|gbm|The New Bridge was finished in 1793.|It crosses a gorge about 100 metres deep.
+*Belém Tower|Lisbon, Portugal|38.692,-9.216|castle:n=4,c=#efe4cc,r=#efe4cc,one=1|wbp|It guarded the harbour in the Age of Discovery.|Ropes and knots are carved into its stone.
+Pena Palace|Sintra, Portugal|38.788,-9.391|perch:c=#e2b23f/#c8523f,r=#c8523f,h=5,b=fort|gfh|A king painted his hilltop palace red and yellow.|It mixes Moorish, Gothic and Renaissance styles.
+Porto Ribeira|Porto, Portugal|41.140,-8.611|canal:c=#e8b04a/#d9694a/#6fa3b8/#f0e2c4,r=#c4623f|wb|Port wine ages in cellars across the river.|Blue tiles cover many of the city's churches.
+Benagil Cave|Algarve, Portugal|37.087,-8.426|fjord:s=arch,c=#e6ab5e|w|A hole in the roof lights the beach inside.|It is reached from the sea by boat, kayak or board.
+*Colosseum|Rome, Italy|41.890,12.492|colos:c=#dcbd8c,ru=1|cyb|It opened in AD 80 and could hold about 50,000 people.|Lifts and trapdoors were hidden under the arena.
+Roman Forum|Rome, Italy|41.893,12.485|ruin:c=#e2cda5,n=12|gyb|This was the centre of public life in ancient Rome.|Cows grazed over the ruins in later centuries.
+Pantheon|Rome, Italy|41.899,12.477|greek:n=8,c=#cdb898,dm=1|cb|Its dome is still the largest made of unreinforced concrete.|Rain falls through the open hole at the top.
+Trevi Fountain|Rome, Italy|41.901,12.483|cut:s=trevi,c=#efe3cc|cb|Visitors toss coins over their shoulder into the water.|The coins are collected for charity.
+*St Peter's Basilica|Vatican City|41.902,12.453|dome:c=#ecdfc4,d=#9fb0b8,w=11|cb|Michelangelo helped design the great dome.|Curved rows of columns embrace the square.
+*Leaning Tower of Pisa|Pisa, Italy|43.723,10.397|camp:s=pisa,c=#f2ebda,lean=1|gtb|It began to lean while it was still being built.|Engineers straightened it a little in the 1990s to save it.
+*Venice Grand Canal|Venice, Italy|45.438,12.336|canal:c=#e6a070/#e9cf9c/#d98268/#f1e4cd,r=#c46a48,gon=1|wb|The city stands on more than 100 small islands.|Millions of wooden piles hold up its buildings.
+St Mark's Basilica|Venice, Italy|45.435,12.340|mosque:m=0,c=#efdcba,d=#8fa3a8,camp=1|cbw|Gold mosaics cover its ceilings.|Its bell tower fell in 1902 and was rebuilt.
+Florence Cathedral|Florence, Italy|43.773,11.256|dome:c=#f1e7d2,d=#c8603f,w=8,camp=1|cby|Brunelleschi built the dome without a full wooden frame.|It is still the largest brick dome in the world.
+Ponte Vecchio|Florence, Italy|43.768,11.253|bridge:s=shops,c=#e6b063|cbw|Shops have lined this bridge for centuries.|Goldsmiths replaced butchers here in the 1590s.
+Milan Cathedral|Milan, Italy|45.464,9.192|cath:sp=14,c=#f3ece0|cb|It took almost six centuries to finish.|More than 3,000 statues decorate it.
+*Cinque Terre|Liguria, Italy|44.134,9.683|vill:c=#e9a15b/#e36f5a/#f0cf7a/#f4b9a0/#a9c1a0,n=26,s=1|wh|Five fishing villages cling to the cliffs.|Terraced vineyards climb the slopes above them.
+Amalfi Coast|Positano, Italy|40.628,14.485|vill:c=#f3dcb8/#eeb28e/#f6ead6/#e48f6e,d=#5f9a6b,n=30,s=1|wm|Lemons as big as a fist grow on the terraces.|The coast road twists along the cliff edge.
+*Pompeii|Campania, Italy|40.750,14.487|ruin:c=#c98f68,n=10|gym|Vesuvius buried the town in AD 79.|Bakeries, paintings and graffiti survived under the ash.
+Mount Etna|Sicily, Italy|37.751,14.993|volc:s=crater,c=#5b4c49|dm|It is one of the most active volcanoes in the world.|Farmers grow grapes in its dark soil.
+Valley of the Temples|Agrigento, Italy|37.290,13.587|greek:n=6,c=#dba868|gyw|Greek settlers built these temples in the 5th century BC.|The Temple of Concordia is one of the best preserved.
+Trulli of Alberobello|Puglia, Italy|40.784,17.237|vill:c=#f7f2e6,cone=1,n=18|gt|These houses have cone roofs of stacked stone.|The roofs were traditionally built without mortar.
+Lake Como|Lombardy, Italy|45.987,9.257|fjord:s=lake,c=#6d8d6a|wmb|The lake is shaped like an upside-down Y.|Villas and gardens have lined it since Roman times.
+Tre Cime di Lavaredo|Dolomites, Italy|46.619,12.303|canyon:s=peaks,c=#cdb49a|gfm|The three pale peaks glow orange at sunset.|The Dolomites were once coral reefs under the sea.
+Arena di Verona|Verona, Italy|45.439,10.994|colos:c=#e6b79a|cb|Operas are staged here on summer nights.|It is even older than the Colosseum.
+*Matterhorn|Zermatt, Switzerland|45.976,7.658|mount:h=17,c=#8b8f9b,sn=.8,sh=1|gfmb|It was first climbed in 1865.|Its four faces point close to north, south, east and west.
+Jungfraujoch|Bernese Alps, Switzerland|46.547,7.985|ice:s=glacier|sm|Its railway station is the highest in Europe.|It looks over the Aletsch, the largest glacier in the Alps.
+Château de Chillon|Montreux, Switzerland|46.414,6.927|castle:n=5,c=#dcc7a3,r=#a9684a|iwm|The castle stands on a rock in Lake Geneva.|Lord Byron wrote a famous poem about a prisoner here.
+Chapel Bridge|Lucerne, Switzerland|47.052,8.307|bridge:s=wood,c=#9b6a45|wbm|This covered wooden bridge dates from the 14th century.|Painted panels hang under its roof.
+*Neuschwanstein Castle|Bavaria, Germany|47.558,10.750|perch:c=#f1ead9,r=#55688a,h=5,b=fairy|gfm|King Ludwig II built his fairy-tale dream here.|He died before it was finished.
+Brandenburg Gate|Berlin, Germany|52.516,13.378|arch:s=gate,c=#dcc596|cbt|It once stood beside the Berlin Wall.|A chariot with four horses rides on top.
+Cologne Cathedral|Cologne, Germany|50.941,6.958|cath:t=2,c=#8f8577,r=#59646a,tall=1|cbw|It took more than 600 years to complete.|Its twin spires reach 157 metres.
+Rothenburg ob der Tauber|Bavaria, Germany|49.377,10.179|canal:c=#e8b45c/#cf6f52/#f0e2c0/#8fb0a0,r=#b8563c,dry=1,tf=1|gt|Walls still ring the old town.|You can walk along the top of them.
+Elbphilharmonie|Hamburg, Germany|53.541,9.984|mod:s=wave|cbw|A glass concert hall sits on an old warehouse.|Its roof curves like waves.
+Eltz Castle|Rhineland, Germany|50.205,7.337|perch:c=#dfcfac,r=#5d5a62,h=3.5,b=fort|gf|The same family has owned it for over 850 years.|It stands hidden in a wooded valley.
+Schönbrunn Palace|Vienna, Austria|48.185,16.312|pal:c=#efc65e,r=#8c6a55,f=1|gt|It was the summer home of the Habsburgs.|Mozart played here when he was six.
+*Hallstatt|Upper Austria|47.562,13.649|canal:c=#f0e0c0/#c99a6a/#e7bf7a/#d8876a,r=#6b5147,spire=1|wmf|People have mined salt here for thousands of years.|The village sits between a lake and steep mountains.
+Hohensalzburg Fortress|Salzburg, Austria|47.795,13.047|perch:c=#efe8d8,r=#86858b,h=5,b=fort|gbmw|It is one of the largest medieval castles in Europe.|It was begun in 1077.
+*Amsterdam Canals|Amsterdam, Netherlands|52.370,4.890|canal:c=#8d4a3a/#3f4a52/#b7694a/#c9a27a/#6a3c34,r=#54453f,g=1|wbt|The canal ring was dug in the 1600s.|The city has more than 1,500 bridges.
+Kinderdijk Windmills|Netherlands|51.883,4.636|mod:s=mill|gwt|Nineteen windmills once pumped the land dry.|They were built around 1740.
+Keukenhof Tulips|Lisse, Netherlands|52.270,4.546|grove:s=tulip|gwt|About seven million bulbs are planted each year.|The garden opens for only about eight weeks in spring.
+Bruges|Flanders, Belgium|51.208,3.225|canal:c=#c98b5e/#e4d0a4/#a85a42/#d8b27e,r=#a5523c,g=1,spire=1|wbt|Trade made it one of medieval Europe's richest cities.|Swans glide along its canals.
+Grand-Place|Brussels, Belgium|50.847,4.352|camp:c=#e6d2a4,r=#6a7480,h=11,hall=1,sp=1|cb|Guild houses trimmed in gold surround the square.|Every two years a carpet of flowers is laid here.
+Atomium|Brussels, Belgium|50.895,4.341|mod:s=atom|gt|It shows an iron crystal enlarged 165 billion times.|It was built for Expo 58.
+Vianden Castle|Luxembourg|49.935,6.202|perch:c=#dcc6a0,r=#5e6474,h=4,b=fort|gfh|It was built on the site of a Roman fort.|It was restored after falling into ruin.
+*Nyhavn|Copenhagen, Denmark|55.680,12.591|canal:c=#e8a53c/#d9573f/#4f86a6/#f0d58a/#6fa07c,r=#a5533c,ship=1|wb|Hans Christian Andersen lived in several houses here.|The harbour was dug by hand in the 1670s.
+The Little Mermaid|Copenhagen, Denmark|55.693,12.599|statue:s=mermaid,c=#6d8a78|w|The bronze statue has sat here since 1913.|She is only 1.25 metres tall.
+Kronborg Castle|Helsingør, Denmark|56.039,12.621|castle:n=4,c=#d9c3a0,r=#6f9a88|gw|Shakespeare set Hamlet here.|It guards the narrow strait between Denmark and Sweden.
+*Geirangerfjord|Norway|62.101,7.094|fjord:s=fjord,c=#5f7a62|wm|Waterfalls drop straight down its walls.|Abandoned farms cling to ledges high above the water.
+Bryggen|Bergen, Norway|60.397,5.324|canal:c=#c8503c/#e0a040/#f0e6d0/#a8402f,r=#5a4a44,g=1,wood=1|wm|Merchants of the Hanseatic League traded dried cod here.|The wooden houses were rebuilt after many fires.
+*Lofoten Islands|Reine, Norway|67.932,13.089|lagoon:s=nordic|iwm|Red fishing cabins stand on stilts over the sea.|The sun does not set here for weeks in summer.
+Trolltunga|Vestland, Norway|60.124,6.740|fjord:s=ledge,c=#8c8f90|wm|The rock tongue hangs about 700 metres above the lake.|The usual hike takes a full day.
+Urnes Stave Church|Luster, Norway|61.298,7.322|pag:t=4,c=#6b4630,r=#4c3527,eu=1|gmw|It was built around 1130.|Carved animals twist around its doorway.
+Stockholm Old Town|Stockholm, Sweden|59.325,18.071|canal:c=#e0a24a/#d47a4c/#e8c98a/#b9583f,r=#6f4a3e,spire=1|wb|Gamla Stan dates from the 13th century.|Its narrowest lane is only 90 centimetres wide.
+Icehotel|Jukkasjärvi, Sweden|67.851,20.594|ice:s=house|snf|The hotel is rebuilt every winter from river ice.|It melts back into the river in spring.
+Turning Torso|Malmö, Sweden|55.613,12.976|sky:s=twist,c=#eef1f2,h=16|cw|The tower twists 90 degrees from bottom to top.|It was inspired by a sculpture of a moving body.
+Helsinki Cathedral|Helsinki, Finland|60.170,24.952|dome:c=#f7f4ec,d=#6fa390,w=6|cbw|Wide steps lead up from Senate Square.|It was built in the 1800s.
+Aurora over Lapland|Rovaniemi, Finland|66.544,25.847|ice:s=igloo|snf|The Arctic Circle passes just north of town.|The aurora appears on many clear winter nights.
+*Jökulsárlón|Iceland|64.048,-16.179|ice:s=berg|swm|Icebergs drift from a glacier to the sea.|Pieces wash up on a black sand beach like diamonds.
+Kirkjufell|Snæfellsnes, Iceland|64.942,-23.307|mount:h=9,c=#6f8a5c,sn=.1,fall=1|gwm|Its name means "church mountain".|A small waterfall beside it makes a famous view.
+Skógafoss|Iceland|63.532,-19.511|falls:w=5,h=9,c=#5e6b55|gh|The falls drop about 60 metres.|On sunny days a rainbow often appears in the spray.
+Hallgrímskirkja|Reykjavík, Iceland|64.142,-21.927|cath:t=1,c=#d9d6cc,r=#a7a9a6,ice=1|cb|Its stepped front echoes basalt lava columns.|It took more than 40 years to build.
+Geysir|Haukadalur, Iceland|64.310,-20.302|volc:s=geyser|gh|The English word geyser comes from this place.|Nearby Strokkur erupts every few minutes.
+*Charles Bridge|Prague, Czechia|50.086,14.411|bridge:s=stone,c=#c9b48c|cbw|Thirty statues line the bridge.|King Charles IV began it in 1357.
+Prague Castle|Prague, Czechia|50.091,14.401|cath:t=2,c=#cdb98f,r=#5f7a70|cbt|It is one of the largest ancient castles in the world.|A Gothic cathedral stands inside its walls.
+Český Krumlov|Czechia|48.813,14.315|canal:c=#efd4a0/#e6a98a/#cfd8b8/#f4ecd8,r=#c05a3c,spire=1|wbh|A river loops almost all the way around the town.|Its castle tower is painted pink and green.
+*Hungarian Parliament|Budapest, Hungary|47.507,19.046|dome:c=#efe3c8,d=#9a4a3c,w=12,sp=1|cbw|It has 691 rooms.|About 40 kilograms of gold decorate it.
+Fisherman's Bastion|Budapest, Hungary|47.502,19.035|castle:n=7,c=#f3ead6,r=#e6d8bc|gbt|Seven towers stand for the seven Magyar tribes.|It was built as a lookout, not a fort.
+Kraków Main Square|Kraków, Poland|50.062,19.938|cath:t=2,c=#b5603f,r=#6a7a70|cb|A trumpeter plays from the church tower every hour.|It is one of the largest medieval squares in Europe.
+Malbork Castle|Pomerania, Poland|54.040,19.028|castle:n=6,c=#b45a3e,r=#a34a34|gwt|It is the largest castle in the world by land area.|Teutonic Knights built it from millions of bricks.
+Bran Castle|Transylvania, Romania|45.515,25.367|perch:c=#ece0c8,r=#b4583c,h=3.5,b=fort|gfm|It is linked to the story of Dracula.|Queen Marie of Romania made it her home.
+Palace of the Parliament|Bucharest, Romania|44.427,26.088|pal:c=#e6dcc4,r=#d5c8aa,w=14,tall=1|ct|It is one of the heaviest buildings on Earth.|Only part of its rooms are in use.
+Rila Monastery|Bulgaria|42.133,23.340|onion:n=5,c=#f1e6d2/#c9583c,d=#7f8f8a,st=1|gfm|Striped arches surround its courtyard.|A hermit, Saint Ivan of Rila, founded it.
+Alexander Nevsky Cathedral|Sofia, Bulgaria|42.696,23.333|mosque:m=0,c=#ece2cc,d=#d9ae45,tier=1|cb|Its domes are covered in gold leaf.|It can hold about 5,000 people.
+*Dubrovnik|Croatia|42.641,18.108|castle:n=8,c=#e4d3b0,r=#c8603c,town=1|wh|Walls almost two kilometres long circle the old town.|Its main street was once a sea channel.
+Plitvice Lakes|Croatia|44.880,15.616|falls:w=12,h=4,c=#6d8a58,n=3|gf|Sixteen lakes spill into one another.|Minerals turn the water blue and green.
+Pula Arena|Pula, Croatia|44.873,13.850|colos:c=#efe6d0|cbw|It is one of the largest surviving Roman arenas.|Concerts and films are still shown here.
+Lake Bled|Slovenia|46.364,14.095|lagoon:s=church|iwmf|A church stands on the lake's tiny island.|Visitors ring its bell to make a wish.
+*Stari Most|Mostar, Bosnia and Herzegovina|43.337,17.815|bridge:s=hump,c=#dccca6|gbwm|Divers leap from the bridge into the cold river.|It was destroyed in 1993 and rebuilt in 2004.
+Bay of Kotor|Montenegro|42.425,18.771|fjord:s=lake,c=#7f8f78|wmb|Mountains drop straight into this winding bay.|Walls climb the cliff above the old town.
+Berat|Albania|40.706,19.946|vill:c=#f6f0e2,rf=#b8603f,n=26,s=1|ghw|It is called the city of a thousand windows.|People still live inside its castle walls.
+Lake Ohrid|North Macedonia|41.111,20.789|onion:n=1,c=#c98a5e,d=#b8573a|wmy|It is one of Europe's oldest lakes.|The small church of St John stands above the water.
+*Acropolis of Athens|Athens, Greece|37.972,23.726|greek:n=8,c=#ecd9ae,hill=3|gyb|The Parthenon was finished in the 5th century BC.|Its columns lean slightly inward to look straight.
+*Santorini|Oia, Greece|36.462,25.376|vill:c=#fbf8f0,d=#2f62ad,n=28,s=1,wm=1,t=1|i|A huge volcanic eruption shaped the island.|Houses were dug into the cliff to stay cool.
+Mykonos Windmills|Mykonos, Greece|37.445,25.326|mod:s=mill,c=#faf6ec|wd|The windmills ground wheat with the strong island wind.|Venetians built the first ones in the 16th century.
+Meteora|Thessaly, Greece|39.721,21.631|karst:n=6,h=9,c=#b09a80,mon=1|gfh|Monks once reached the monasteries by rope and net.|Six monasteries are still active.
+Delphi|Phocis, Greece|38.482,22.501|greek:n=6,c=#dcc49a,ru=1|gym|Ancient Greeks called it the navel of the world.|Leaders came here to ask the oracle for advice.
+Navagio Beach|Zakynthos, Greece|37.859,20.625|fjord:s=cove,c=#efe6cf|w|A rusting shipwreck lies on the white sand.|Tall cliffs wrap around the bay.
+Palace of Knossos|Crete, Greece|35.298,25.163|ruin:c=#c96a48,n=9|gyh|It was the heart of Minoan culture about 3,500 years ago.|Myth places the Minotaur's maze here.
+Azure Window Coast|Gozo, Malta|36.053,14.188|fjord:s=stack,c=#dcb878|w|A famous sea arch stood here until a storm in 2017.|Divers now explore its fallen stones.
+Valletta|Malta|35.899,14.514|dome:c=#e6cd98,d=#c9b088,w=9,camp=1|wba|The Knights of St John founded it in 1566.|The whole city is a World Heritage Site.
+*Saint Basil's Cathedral|Moscow, Russia|55.753,37.623|onion:n=9,c=#c05a3e,d=#3f8f6a/#e0a83a/#3f78b0/#c8453a/#e8e0c8,tent=1|cb|Ivan the Terrible ordered it in the 1550s.|Each dome has its own colour and pattern.
+Winter Palace|Saint Petersburg, Russia|59.940,30.314|pal:c=#7fb8a4,r=#8b8d8c,w=13|cw|It holds the Hermitage Museum.|Cats have guarded its cellars from mice since the 1700s.
+Peterhof|Saint Petersburg, Russia|59.884,29.908|pal:c=#efcb62,r=#c9ccc8,f=2|gtu|Its fountains run without any pumps.|A golden Samson opens the jaws of a lion.
+*Lake Baikal|Siberia, Russia|53.200,107.340|ice:s=lake|swm|It is the deepest and oldest lake in the world.|It holds about a fifth of Earth's unfrozen fresh water.
+Kizhi Pogost|Karelia, Russia|62.067,35.224|onion:n=13,c=#8a7560,d=#a9a090,wood=1|gwf|The main church has 22 wooden domes.|It was built in 1714.
+Valley of Geysers|Kamchatka, Russia|54.431,160.139|volc:s=geyser|gmf|It was only discovered in 1941.|Bears wander among the steam.
+The Motherland Calls|Volgograd, Russia|48.742,44.537|statue:s=sword,c=#c9c5b8|gh|The statue is 85 metres tall with its sword.|It remembers the Battle of Stalingrad.
+Saint Sophia Cathedral|Kyiv, Ukraine|50.453,30.514|onion:n=7,c=#f4f0e6,d=#5f9a78/#dcb04a|gbt|It was begun in the 11th century.|Its mosaics are almost a thousand years old.
+Swallow's Nest|Crimea|44.431,34.128|perch:c=#e8dcc4,r=#8f8a84,h=6,b=fairy|w|The tiny castle stands on a cliff above the Black Sea.|It was built in 1912.
+Mir Castle|Belarus|53.451,26.473|castle:n=5,c=#b5563e,r=#a4553e|gwt|It mixes Gothic, Baroque and Renaissance styles.|Its towers are red brick with white panels.
+Trakai Island Castle|Lithuania|54.653,24.934|castle:n=4,c=#b9583c,r=#a94a34|iwf|It stands on an island in Lake Galvė.|Grand Duke Vytautas made it his home.
+House of the Blackheads|Riga, Latvia|56.947,24.107|canal:c=#c8573f/#e6b458/#7fa08c/#e8d8b4,r=#7a4a3c,g=1,dry=1|cb|It was a club for unmarried merchants.|It was rebuilt in the 1990s.
+Tallinn Old Town|Tallinn, Estonia|59.437,24.745|castle:n=7,c=#cfc3a8,r=#c4553a,town=1|gwt|It is one of the best kept medieval towns in Europe.|Its pharmacy has been open since at least 1422.
+*Hagia Sophia|Istanbul, Türkiye|41.009,28.980|mosque:m=4,c=#d98f70,d=#9fa8a8,tier=1|cbtw|It has been a church, a mosque, a museum and a mosque again.|It was the largest cathedral in the world for centuries.
+Blue Mosque|Istanbul, Türkiye|41.005,28.977|mosque:m=6,c=#d9d5cb,d=#7d93a6,tier=1|cbt|Its six minarets were unusual for their time.|More than 20,000 blue tiles line the inside.
+*Cappadocia|Göreme, Türkiye|38.643,34.829|capp|dh|Wind and rain carved soft volcanic rock into chimneys.|People dug homes, churches and whole cities underground.
+Pamukkale|Denizli, Türkiye|37.924,29.119|volc:s=pamuk|gyh|Its name means "cotton castle".|Hot springs built these white pools over thousands of years.
+Library of Celsus|Ephesus, Türkiye|37.939,27.341|cut:s=lib,c=#e6d3ac|gyh|It once held about 12,000 scrolls.|It was built as a tomb for a Roman governor.
+Mount Nemrut|Adıyaman, Türkiye|37.981,38.741|statue:s=heads,c=#cbb891|dm|Stone heads of gods sit on the mountaintop.|A king built it as his tomb in the 1st century BC.
+Sumela Monastery|Trabzon, Türkiye|40.690,39.658|perch:c=#e6d9bf,r=#8a7a6a,h=9,b=cliff|gfm|It clings to a cliff about 300 metres above the valley.|It was founded in the 4th century.
+Gergeti Trinity Church|Stepantsminda, Georgia|42.663,44.620|perch:c=#a8987e,r=#8d8272,h=5,b=church|gmn|It stands at 2,170 metres below Mount Kazbek.|Treasures were hidden here in times of war.
+Garni Temple|Armenia|40.112,44.730|greek:n=6,c=#a9a294,s=.7|gmy|It is the only standing Greco-Roman building in the country.|It was rebuilt after an earthquake.
+Flame Towers|Baku, Azerbaijan|40.359,49.826|sky:s=flame,c=#7fa6bd,h=13|cakw|The towers look like flames and light up at night.|Azerbaijan is known as the Land of Fire.
+*Petra|Jordan|30.322,35.452|cut:s=petra,c=#d98a62|d|Its Treasury was carved from a rose-red cliff.|Visitors reach it through a narrow gorge.
+Wadi Rum|Jordan|29.576,35.420|canyon:s=mesa,c=#c9764e|d|Many films have used it to stand in for Mars.|Bedouin camps welcome travellers under the stars.
+Jerash|Jordan|32.277,35.891|ruin:c=#e0c594,n=16,ov=1|gyh|It is one of the best preserved Roman cities.|Columns circle its oval plaza.
+Dead Sea|Jordan|31.560,35.560|dunes:s=salt,c=#d9c7a4|dwm|It is the lowest place on land on Earth.|Water this salty lets everyone float.
+*Dome of the Rock|Jerusalem|31.778,35.235|mosque:m=0,c=#4f8fae,d=#e3b23c,oct=1|cya|It was completed around AD 691.|It is holy to several faiths.
+Western Wall|Jerusalem|31.777,35.234|wall:s=flat,c=#e6d3a8|ca|Visitors tuck written prayers into its cracks.|It supported the platform of the Second Temple.
+Masada|Judaean Desert, Israel|31.316,35.354|perch:c=#dcbd8a,r=#dcbd8a,h=7,b=ruin,flat=1|dm|King Herod built palaces on this flat hilltop.|A snaking path climbs up from the desert.
+Church of the Nativity|Bethlehem, Palestine|31.704,35.207|cath:t=1,c=#e2d0a6,r=#b9a27c,sm=1|ca|It is one of the oldest churches still in use.|Visitors stoop to enter through its low door.
+Baalbek|Lebanon|34.007,36.204|greek:n=8,c=#dfbd84,ru=1,big=1|gym|Its columns are among the tallest the Romans raised.|Some foundation stones weigh hundreds of tonnes.
+Citadel of Aleppo|Aleppo, Syria|36.199,37.163|perch:c=#d9c096,r=#d9c096,h=4,b=fort|da|People have used this hill for about 5,000 years.|A stone bridge leads up to its great gate.
+Palmyra|Syria|34.551,38.269|ruin:c=#e5bd80,n=16|dp|It was a rich oasis on the trade routes.|Queen Zenobia once ruled an empire from here.
+*Ziggurat of Ur|Dhi Qar, Iraq|30.963,46.103|step:l=3,c=#c79a68,s=.8|d|It was built more than 4,000 years ago for the moon god.|Its core is mud brick.
+Ishtar Gate of Babylon|Babil, Iraq|32.543,44.421|castle:n=2,c=#2f66a0,r=#d9b04a,gate=1|dpa|Blue bricks showed bulls and dragons.|The original gate stands in a museum in Berlin.
+*Persepolis|Fars, Iran|29.935,52.890|ruin:c=#cbb79a,n=14,tall=1|dm|It was the grand capital of the Persian Empire.|Alexander the Great's army burned it in 330 BC.
+*Naqsh-e Jahan Square|Isfahan, Iran|32.657,51.678|mosque:m=2,c=#d9b680,d=#3a93a8,iw=1|cau|Its name means "image of the world".|Turquoise tiles cover the Shah Mosque.
+Nasir al-Mulk Mosque|Shiraz, Iran|29.609,52.548|mosque:m=2,c=#e0a9a0,d=#d98a92,iw=1,s=.8|cat|Morning sun fills it with coloured light.|Its tiles use an unusual amount of pink.
+Azadi Tower|Tehran, Iran|35.700,51.338|arch:s=azadi,c=#efe9dc|gtmk|It was built in 1971 from white marble.|It marks the western gateway to the city.
+*Burj Khalifa|Dubai, United Arab Emirates|25.197,55.274|sky:s=burj,c=#a9c3cf,h=24|ckpu|At 828 metres it is the tallest building in the world.|Its shape was inspired by a desert flower.
+Burj Al Arab|Dubai, United Arab Emirates|25.141,55.185|sky:s=sail,c=#eef3f4,h=13|wkp|It looks like the sail of a ship.|It stands on its own small island.
+*Sheikh Zayed Grand Mosque|Abu Dhabi, United Arab Emirates|24.412,54.475|mosque:m=4,c=#fbf8f1,d=#fbf8f1,o=1,tier=1|cpu|It has 82 marble domes.|Its main carpet is one of the largest ever made by hand.
+Museum of Islamic Art|Doha, Qatar|25.295,51.539|mod:s=cubes|wkp|I. M. Pei designed it when he was in his 80s.|It stands on an island built for it.
+Kuwait Towers|Kuwait City, Kuwait|29.390,48.003|mod:s=kuwait|wka|The spheres are covered in blue and green sequins of steel.|Two of the towers store water.
+Kingdom Centre|Riyadh, Saudi Arabia|24.711,46.674|sky:s=opener,c=#9db7c2,h=16|ckpa|A sky bridge crosses the gap at the top.|The bridge is about 300 metres up.
+*Hegra|AlUla, Saudi Arabia|26.792,37.953|cut:s=tomb,c=#d9a066|d|The Nabataeans carved more than 100 tombs here.|They also built Petra.
+Masjid al-Haram|Mecca, Saudi Arabia|21.423,39.826|mosque:m=6,c=#eee8da,d=#e6ddc8,kaaba=1|cam|Muslims around the world face the Kaaba when they pray.|Millions of pilgrims come here for Hajj.
+Sultan Qaboos Grand Mosque|Muscat, Oman|23.584,58.389|mosque:m=4,c=#ecdcbc,d=#d9b05a|cpmt|Its chandelier weighs more than eight tonnes.|It took over six years to build.
+Shibam|Hadhramaut, Yemen|15.927,48.626|mud:s=towers,c=#c99566|dmp|It is called the Manhattan of the desert.|Its mud-brick towers rise up to 11 storeys.
+Socotra Dragon Trees|Socotra, Yemen|12.500,53.900|grove:s=dragon|dm|These umbrella-shaped trees have dark red sap.|About a third of the island's plants grow nowhere else.
+*Registan|Samarkand, Uzbekistan|39.655,66.976|mosque:m=4,c=#dcb780,d=#2f94a8,iw=1,trio=1|cta|Three grand schools face one square.|Samarkand was a jewel of the Silk Road.
+Itchan Kala|Khiva, Uzbekistan|41.378,60.360|mud:s=khiva,c=#d3a878|da|Mud walls circle the whole old town.|A short, fat turquoise minaret was never finished.
+Darvaza Gas Crater|Turkmenistan|40.253,58.440|volc:s=fire|d|This burning pit has glowed for decades.|It is nicknamed the Door to Hell.
+Charyn Canyon|Kazakhstan|43.351,79.079|canyon:s=gorge,c=#c98058|dm|Its red towers are called the Valley of Castles.|A river cut it over millions of years.
+Song-Kul Lake|Kyrgyzstan|41.843,75.130|grove:s=yurt|gmw|Herders bring their yurts here every summer.|The lake lies above 3,000 metres.
+Pamir Highway|Tajikistan|38.560,73.500|mount:h=12,c=#a58a76,sn=.7|dm|It is one of the highest roads in the world.|The Pamirs are called the Roof of the World.
+Band-e Amir|Bamyan, Afghanistan|34.840,67.230|fjord:s=lake,c=#d0a184|dwm|Six deep blue lakes are held by natural dams.|It was the country's first national park.
+*Taj Mahal|Agra, India|27.175,78.042|mosque:m=4,c=#f7f1e6,d=#f7f1e6,o=1,taj=1|gyu|Shah Jahan built it for his wife Mumtaz Mahal.|The marble changes from pink to white to gold through the day.
+*Amber Fort|Jaipur, India|26.985,75.851|perch:c=#e0a968,r=#d08f52,h=3.5,b=fort|dhw|One hall is covered in thousands of tiny mirrors.|Walls run along the hills around it.
+Hawa Mahal|Jaipur, India|26.924,75.827|cut:s=hawa,c=#d9765c|ca|It has 953 small windows.|Royal women could watch the street without being seen.
+*Golden Temple|Amritsar, India|31.620,74.877|mosque:m=0,c=#e4b545,d=#e4b545,o=1,s=.7,pool=1|iw|It is the holiest place in Sikhism.|Its kitchen serves free meals to everyone, day and night.
+*Varanasi Ghats|Varanasi, India|25.307,83.011|ter:s=ghat,c=#d9b07c|wa|Stone steps lead down to the river Ganges.|It is one of the oldest living cities in the world.
+Meenakshi Temple|Madurai, India|9.920,78.119|gop:n=4,c=#e08a5a/#5aa0a8/#e6c45a/#c85a7a,t=9|cpa|Its towers are covered in thousands of painted figures.|It has 14 gateway towers.
+Hampi|Karnataka, India|15.335,76.460|gop:n=1,c=#d3b083,t=7,ru=1|dpw|It was the capital of a great empire.|Giant boulders are scattered between its temples.
+Lotus Temple|Delhi, India|28.554,77.259|mod:s=lotus|gtu|Twenty-seven marble petals form its shape.|People of any faith may enter.
+Qutub Minar|Delhi, India|28.524,77.185|camp:s=qutub,c=#c9714a,h=15|gt|It is one of the tallest brick minarets in the world.|An ancient iron pillar nearby has hardly rusted.
+India Gate|Delhi, India|28.613,77.230|arch:c=#dcb684|gt|It honours soldiers of the British Indian Army.|Families picnic on the lawns around it.
+Gateway of India|Mumbai, India|18.922,72.835|arch:c=#d9ab68,dm=1|cwk|It was finished in 1924 beside the harbour.|Boats to Elephanta Island leave from here.
+Kerala Backwaters|Alappuzha, India|9.498,76.339|lagoon:s=houseboat|iwp|Thatched houseboats drift past rice fields.|Some farmland here lies below sea level.
+Ellora Caves|Maharashtra, India|20.027,75.179|cut:s=ellora,c=#a98a72|gh|The Kailasa temple was carved from a single rock.|Workers cut it from the top down.
+Khajuraho|Madhya Pradesh, India|24.853,79.920|prang:n=5,c=#d9b07a,sh=1|gt|The temples were built about a thousand years ago.|Around 25 of the original 85 survive.
+Konark Sun Temple|Odisha, India|19.888,86.095|step:l=5,c=#b98d68,s=1.2,wh=1|gp|It is shaped like a giant chariot with 24 wheels.|The wheels can be used as sundials.
+Mysore Palace|Mysuru, India|12.305,76.655|pal:c=#e6d0a8,r=#b8504a,w=9,dm=1|cpt|Nearly 100,000 bulbs light it up on special nights.|Millions of people visit every year.
+Jaisalmer Fort|Rajasthan, India|26.913,70.913|perch:c=#e3b45c,r=#e3b45c,h=3,b=fort|da|Its yellow sandstone glows gold at sunset.|Thousands of people still live inside.
+Pangong Lake|Ladakh, India|33.750,78.650|fjord:s=lake,c=#b99678|dwm|The salty lake lies above 4,200 metres.|It changes colour through the day.
+Sundarbans|India and Bangladesh|21.950,89.180|safari:a=tiger,s=mangrove|gwf|It is the largest mangrove forest in the world.|Tigers here are strong swimmers.
+Somapura Mahavihara|Paharpur, Bangladesh|25.031,88.977|step:l=3,c=#b5683f,s=.7|gtp|It was a great Buddhist centre of learning.|It dates from the 8th century.
+Badshahi Mosque|Lahore, Pakistan|31.588,74.310|mosque:m=4,c=#b8553c,d=#f4ecdc,o=1,tier=1|cta|It was built in 1673 by the emperor Aurangzeb.|Its courtyard can hold tens of thousands of people.
+K2|Karakoram, Pakistan|35.881,76.513|mount:h=18,c=#7f8797,sn=.9,sh=1|sm|It is the second highest mountain on Earth.|Its steep faces make it harder to climb than Everest.
+Mohenjo-daro|Sindh, Pakistan|27.329,68.139|ruin:c=#b9704a,n=4,wl=1|d|This city was planned with streets and drains 4,500 years ago.|No one has fully read its writing.
+Hunza Valley|Gilgit, Pakistan|36.316,74.650|ter:s=rice,c=#a8b060|glm|Apricot trees bloom below snowy peaks.|An old fort watches over the valley.
+*Mount Everest|Nepal|27.988,86.925|mount:h=19,c=#77809a,sn=1,sh=.6,flags=1|sm|At 8,849 metres it is the highest point on Earth.|Edmund Hillary and Tenzing Norgay reached the top in 1953.
+*Boudhanath Stupa|Kathmandu, Nepal|27.721,85.362|stupa:c=#f7f3e8,e=1|cj|Painted eyes look out in all four directions.|People walk around it clockwise as they pray.
+Patan Durbar Square|Lalitpur, Nepal|27.673,85.325|pag:t=3,c=#a85a3e,r=#6b4634,n=3|cjm|Its temples have carved wooden struts and doors.|Many were repaired after the 2015 earthquake.
+Phewa Lake|Pokhara, Nepal|28.215,83.945|fjord:s=lake,c=#6f8f62|wmf|The Annapurna peaks reflect in its water.|A small temple stands on an island.
+*Paro Taktsang|Bhutan|27.492,89.363|perch:c=#f3ead8,r=#b8503a,h=10,b=cliff|gfm|The Tiger's Nest clings to a cliff about 900 metres up.|Legend says a guru flew here on a tigress.
+Punakha Dzong|Bhutan|27.582,89.863|hall:c=#b8573a,w=12,t=2,wall=#f5eee0|gwml|It stands where two rivers meet.|Purple jacaranda trees bloom beside it in spring.
+*Sigiriya|Sri Lanka|7.957,80.760|perch:c=#c87a4c,r=#c87a4c,h=9,b=ruin,flat=1|gfp|A king built his palace on top of this rock.|Giant lion paws guard the last stairway.
+Nine Arch Bridge|Ella, Sri Lanka|6.877,81.061|bridge:s=rail,c=#c9ad88|gfh|It was built of brick, stone and cement, without steel.|Blue trains cross it through the tea hills.
+Temple of the Tooth|Kandy, Sri Lanka|7.294,80.641|hall:c=#b8603f,w=9,t=2,wall=#f6efe0|gwp|It is said to hold a tooth of the Buddha.|A grand parade with elephants is held each year.
+*Maldives|Baa Atoll, Maldives|5.180,73.050|lagoon:s=hut|iwp|About 1,200 coral islands make up the country.|Most of them are barely above the sea.
+*Great Wall at Mutianyu|Beijing, China|40.432,116.570|wall|gfm|Mutianyu's watchtowers were rebuilt in the Ming dynasty.|All the walls together measure over 21,000 kilometres.
+*Forbidden City|Beijing, China|39.916,116.397|hall:c=#e0a33a,w=14,t=2,wall=#b8453a,gate=1|cj|Twenty-four emperors lived here.|It was closed to ordinary people for about 500 years.
+Temple of Heaven|Beijing, China|39.882,116.407|hall:rd=1,c=#2f5f9a,t=3,wall=#b8453a|cyj|Emperors prayed here for a good harvest.|The wooden hall was built without nails.
+Summer Palace|Beijing, China|39.999,116.268|pag:t=4,c=#c8563f,r=#d9a03a,oc=1|gwth|A painted walkway runs over 700 metres by the lake.|A boat made of marble sits at the shore.
+*Terracotta Army|Xi'an, China|34.384,109.278|statue:s=army,c=#b98a68|dt|Farmers digging a well found it in 1974.|Every soldier has a different face.
+Giant Wild Goose Pagoda|Xi'an, China|34.218,108.964|pag:t=7,c=#cba878,r=#a98458,sq=1|cjt|The monk Xuanzang kept Buddhist texts here.|It was first built in AD 652.
+*The Bund|Shanghai, China|31.240,121.490|sky:s=pearl,c=#d98aa0,h=17|cwk|Old banks face a skyline of new towers across the river.|The Oriental Pearl Tower has 11 spheres.
+Yu Garden|Shanghai, China|31.227,121.492|hall:c=#6a6f72,w=7,t=2,wall=#b8453a|cjlu|A Ming official made it for his parents.|A zigzag bridge is said to stop evil spirits.
+Shanghai Tower|Shanghai, China|31.234,121.506|sky:s=twist,c=#b5ccd6,h=22,rd=1|ckw|At 632 metres it is China's tallest building.|Its twist helps it stand against typhoons.
+*West Lake|Hangzhou, China|30.245,120.145|pag:t=5,c=#b8573f,r=#5d5f63,oc=1|wthl|Poets have praised this lake for a thousand years.|Leifeng Pagoda glows above it at sunset.
+Suzhou Gardens|Suzhou, China|31.323,120.629|canal:c=#f4f0e6/#e9e4d8/#f8f5ee,r=#55585c,as=1|wjl|Scholars built these gardens as small worlds.|Moon gates frame each view.
+Zhouzhuang Water Town|Kunshan, China|31.115,120.849|canal:c=#f2ece0/#d8c8ae/#efe8da,r=#4d5054,as=1,gon=1|wj|Stone bridges cross its canals.|Boat rowers sing as they pass.
+*Zhangjiajie|Hunan, China|29.325,110.434|karst:n=22,h=13,c=#b49a7c|gfm|More than 3,000 sandstone pillars rise through the mist.|They helped inspire the floating mountains in Avatar.
+*Li River|Guilin, China|24.920,110.500|karst:n=16,h=8,c=#7f9478,ri=1|gwf|These hills appear on the 20 yuan note.|Some fishermen here still pose with trained cormorants.
+Potala Palace|Lhasa, China|29.658,91.117|perch:c=#f4eee2/#a8443a,r=#d9a840,h=5,b=potala|dm|It was the winter home of the Dalai Lamas.|It has more than 1,000 rooms.
+Leshan Giant Buddha|Sichuan, China|29.545,103.773|statue:s=buddha,c=#b58a70,cliff=1|gfw|This seated Buddha is 71 metres tall.|Carving began in AD 713.
+Jiuzhaigou|Sichuan, China|33.200,103.900|falls:w=12,h=4,c=#6b8a64,n=3,aut=1|gfm|Its lakes are so clear that fallen trees show on the bottom.|Its name means "valley of nine villages".
+Chengdu Panda Base|Chengdu, China|30.733,104.146|safari:a=panda,s=bamboo|gt|Pandas eat bamboo for most of the day.|Baby pandas are born pink and tiny.
+Mogao Caves|Dunhuang, China|40.037,94.804|cut:s=caves,c=#d3a873|dp|Hundreds of painted caves lie beside the Silk Road.|A sealed cave hid tens of thousands of scrolls.
+Crescent Lake|Dunhuang, China|40.088,94.669|dunes:c=#e3b56c,oasis=1|d|A moon-shaped spring lies among the dunes.|The sand hums when it slides down the slopes.
+Rainbow Mountains|Zhangye, China|38.916,100.133|canyon:s=stripe,c=#c8603c|d|Minerals painted these hills in stripes.|They formed over millions of years.
+Huangshan|Anhui, China|30.130,118.170|karst:n=12,h=12,c=#9a9388|gfm|Twisted pines grow out of its bare rock.|A sea of clouds often fills the valleys.
+Longmen Grottoes|Luoyang, China|34.559,112.470|cut:s=caves,c=#b5a084|gwt|About 100,000 statues were carved here.|The largest is over 17 metres tall.
+Harbin Ice Festival|Harbin, China|45.780,126.560|ice:s=city|sn|Whole palaces are built from river ice every winter.|Coloured lights glow inside the blocks.
+Fenghuang Ancient Town|Hunan, China|27.948,109.599|canal:c=#a87650/#8d5f42/#b98a62,r=#4a4846,as=1,wood=1|wjf|Wooden houses stand on stilts above the river.|Its name means "phoenix".
+Fujian Tulou|Yongding, China|24.660,117.050|colos:c=#cfa673,tul=1|gfh|One round house could shelter hundreds of people.|Thick earth walls kept bandits out.
+Honghe Rice Terraces|Yunnan, China|23.120,102.770|ter:s=rice,c=#8fae5c|gmf|The Hani people have farmed them for over 1,000 years.|Flooded fields shine like mirrors.
+Lijiang Old Town|Yunnan, China|26.872,100.233|canal:c=#c98a5a/#a8653f/#e0c8a0,r=#5a5450,as=1|wjm|Streams run beside its cobbled lanes.|Snowy Jade Dragon Mountain stands behind it.
+Canton Tower|Guangzhou, China|23.106,113.324|sky:s=waist,c=#d98a8a,h=20|cwk|Its narrow middle gives it the nickname "slim waist".|It is 600 metres tall.
+Hukou Waterfall|Yellow River, China|36.146,110.443|falls:w=10,h=4,c=#a98a5a,mud=1|dm|The Yellow River squeezes into a narrow gap here.|Its water is golden with silt.
+*Victoria Harbour|Hong Kong|22.294,114.169|sky:s=spire,c=#9fbccb,h=16|cwkm|Red-sailed junks and ferries cross the harbour.|The skyline puts on a light show at night.
+Tian Tan Buddha|Lantau, Hong Kong|22.254,113.905|statue:s=buddha,c=#8a7a5e,steps=1|gfm|Visitors climb 268 steps to reach it.|The bronze Buddha faces north.
+Ruins of St Paul's|Macau|22.198,113.541|cut:s=facade,c=#dccba4|cbt|Only the stone front survived a fire in 1835.|Its carvings mix Asian and European images.
+Taipei 101|Taipei, Taiwan|25.034,121.565|sky:s=pag,c=#7fb0a8,h=18|ckm|It was the world's tallest building until 2009.|A giant steel ball inside steadies it in wind.
+Jiufen|New Taipei, Taiwan|25.110,121.845|vill:c=#b8583f/#8a5a42/#d9a05a,rf=#5a5550,n=24,s=1,lan=1|gwm|Red lanterns hang over its steep lanes.|It was once a gold mining town.
+Sun Moon Lake|Nantou, Taiwan|23.858,120.916|pag:t=9,c=#d9a27a,r=#c4663f,oc=1|wmf|One side is shaped like the sun and the other like a moon.|It is the island's largest lake.
+Orkhon Valley|Mongolia|47.200,102.820|grove:s=yurt|gh|Genghis Khan's empire was ruled from this valley.|Nomads still herd horses and sheep here.
+Genghis Khan Statue|Tsonjin Boldog, Mongolia|47.808,107.530|statue:s=rider,c=#cfd4d6|gh|It is the largest horse statue in the world.|Visitors can walk out onto the horse's head.
+Flaming Cliffs|Gobi Desert, Mongolia|44.138,103.728|canyon:s=mesa,c=#d0683c|d|The first scientifically known dinosaur eggs were found here.|The cliffs glow orange at sunset.
+*Gyeongbokgung|Seoul, South Korea|37.580,126.977|hall:c=#5d7a74,w=11,t=2,wall=#b8584a|cjml|It was the main palace of the Joseon dynasty.|Visitors who wear hanbok can enter for free.
+N Seoul Tower|Seoul, South Korea|37.551,126.988|sky:s=needle,c=#e6e4dc,h=14|gfk|Couples lock padlocks to its fences.|It stands on Namsan mountain.
+Seongsan Ilchulbong|Jeju, South Korea|33.459,126.942|volc:s=tuff,c=#6f8a52|w|It rose from the sea in an eruption about 5,000 years ago.|People climb it to watch the sunrise.
+Bulguksa|Gyeongju, South Korea|35.790,129.332|hall:c=#5f6b68,w=9,wall=#a8584a|gfl|Stone staircases stand for steps to the Buddha's land.|It dates from the 8th century.
+Mount Paektu|North Korea and China|42.006,128.056|volc:s=lake,c=#8a8f88|sm|A deep blue lake fills its crater.|It is sacred in Korean legend.
+*Mount Fuji|Honshu, Japan|35.361,138.727|mount:h=13,c=#6f82a8,sn=.55,fuji=1|gwl|It is Japan's highest mountain at 3,776 metres.|It last erupted in 1707.
+*Fushimi Inari|Kyoto, Japan|34.967,135.773|torii:n=26,c=#e0553a|gf|Thousands of red gates climb the mountain.|Stone foxes carry messages for the god of rice.
+Kinkaku-ji|Kyoto, Japan|35.039,135.729|jcas:t=3,c=#e3b23c,r=#7a6248,gold=1|gwf|Its top two floors are covered in gold leaf.|It was rebuilt in 1955 after a fire.
+Arashiyama Bamboo Grove|Kyoto, Japan|35.017,135.672|grove:s=bamboo|gf|The rustle of its bamboo is a listed sound of Japan.|Stalks can grow very fast in spring.
+Kiyomizu-dera|Kyoto, Japan|34.995,135.785|pag:t=3,c=#d9583c,r=#6a5a4c,n=1,sq=1|gflj|Its wooden stage was built without nails.|The name means "pure water".
+*Itsukushima Shrine|Miyajima, Japan|34.296,132.320|torii:n=1,c=#e0563a,sea=1|wmf|At high tide its great gate seems to float.|Deer wander freely on the island.
+*Himeji Castle|Himeji, Japan|34.839,134.694|jcas:t=5,c=#f7f4ec,r=#7d868c|gljh|It is called the White Heron Castle.|It survived wars and a big earthquake.
+Osaka Castle|Osaka, Japan|34.687,135.526|jcas:t=5,c=#f1eadb,r=#5f9a86|glwk|Toyotomi Hideyoshi began it in 1583.|Its garden has thousands of cherry trees.
+Sensō-ji|Tokyo, Japan|35.715,139.797|hall:c=#5f6468,w=9,t=2,wall=#c8452f,lan=1,pg=1|cjl|It is Tokyo's oldest temple.|A huge red lantern hangs at its gate.
+Tokyo Tower|Tokyo, Japan|35.659,139.745|lat:c=#e0573a,h=16|ckl|It was inspired by the Eiffel Tower and is a little taller.|It opened in 1958.
+Tokyo Skytree|Tokyo, Japan|35.710,139.811|sky:s=needle,c=#dfe6ea,h=21|ckw|At 634 metres it is the tallest tower in Japan.|Old pagodas inspired its shock-proof core.
+Shibuya Crossing|Tokyo, Japan|35.660,139.700|sky:s=block,c=#c9d3da,h=9|ck|Thousands of people can cross at once.|A statue of the loyal dog Hachikō waits nearby.
+Shirakawa-gō|Gifu, Japan|36.258,136.906|vill:c=#a8764e,gas=1,n=12|snf|Steep thatched roofs shed the heavy snow.|Their shape is called "praying hands".
+Great Buddha of Kamakura|Kamakura, Japan|35.317,139.536|statue:s=buddha,c=#7f9a88|gfl|The bronze Buddha was cast in 1252.|A wave swept away the hall around it.
+Nara Park|Nara, Japan|34.685,135.843|safari:a=deer,s=park|glf|Over 1,000 deer live here and some bow for crackers.|A giant wooden hall holds a bronze Buddha.
+Jigokudani Snow Monkeys|Nagano, Japan|36.733,138.462|safari:a=monkey,s=snow|snf|Wild monkeys bathe in the hot springs.|The valley's name means "hell valley".
+Blue Pond|Biei, Japan|43.493,142.614|grove:s=pond|snwf|Minerals make the pond a bright blue.|It was made by accident when a dam was built.
+Churaumi Coast|Okinawa, Japan|26.694,127.878|reef:s=whale|iwp|Whale sharks swim in the aquarium here.|Okinawa was once its own kingdom.
+*Angkor Wat|Siem Reap, Cambodia|13.412,103.867|prang:n=5,c=#b59a76,wat=1|gpu|It is the largest religious monument in the world.|It was first a Hindu temple, then a Buddhist one.
+Ta Prohm|Siem Reap, Cambodia|13.435,103.889|prang:n=3,c=#9a9478,root=1|gf|Giant tree roots grip its walls.|It was left partly as explorers found it.
+Bayon|Angkor Thom, Cambodia|13.441,103.859|prang:n=9,c=#a59a84,face=1|gfp|More than 200 stone faces smile from its towers.|It stood at the centre of the last Khmer capital.
+*Ha Long Bay|Quảng Ninh, Vietnam|20.910,107.180|karst:n=18,h=8,c=#7f8f78,sea=1|iw|Nearly 2,000 limestone islands rise from the sea.|Legend says a dragon made them.
+Hội An|Vietnam|15.877,108.326|canal:c=#efc04f/#e6b23f/#f2d27a,r=#8a5a42,as=1,lan=1|wjp|Silk lanterns light the old port at night.|Traders from Japan and China once lived here.
+Golden Bridge|Bà Nà Hills, Vietnam|15.995,107.996|bridge:s=hands,c=#e2b244|gfm|Two giant stone hands seem to hold the bridge.|It opened in 2018.
+Imperial City of Huế|Huế, Vietnam|16.470,107.578|hall:c=#d9963c,w=12,t=2,wall=#c86a4a,gate=1|cwp|Nguyễn emperors ruled Vietnam from here.|It was modelled partly on Beijing's palace.
+Mù Cang Chải Terraces|Yên Bái, Vietnam|21.850,104.090|ter:s=rice,c=#c9b84e|gmf|The fields turn gold in September and October.|Hmong farmers shaped them by hand.
+Wat Phra Kaew|Bangkok, Thailand|13.751,100.493|stupa:c=#e2b23f,n=1,thai=1|cpj|It holds the Emerald Buddha, which is really jade.|The king changes the statue's robes each season.
+*Wat Arun|Bangkok, Thailand|13.744,100.489|prang:n=5,c=#eee4d2,thin=1|cwp|It is called the Temple of Dawn.|Broken porcelain and shells decorate its towers.
+Ayutthaya|Thailand|14.356,100.567|stupa:c=#c08a62,n=3|gpt|It was one of the largest cities in the world around 1700.|Tree roots wrap a Buddha's head here.
+White Temple|Chiang Rai, Thailand|19.824,99.763|hall:c=#fbfaf5,w=7,t=3,wall=#fbfaf5,thai=1|gwt|An artist began building it in 1997.|Glass pieces make it sparkle in the sun.
+*Phi Phi Islands|Krabi, Thailand|7.678,98.766|karst:n=8,h=8,c=#a5a08a,sea=1,beach=1|iwp|Maya Bay became famous from the film The Beach.|It was closed for years so its coral could recover.
+Kuang Si Falls|Luang Prabang, Laos|19.749,101.992|falls:w=8,h=5,c=#7f8f62,n=3|gf|Its pools are milky turquoise.|Rescued bears live near the entrance.
+Plain of Jars|Laos|19.431,103.152|stones:s=jars|gh|Thousands of giant stone jars lie across these hills.|They were probably used for burials.
+*Bagan|Myanmar|21.172,94.860|stupa:c=#c07a52,n=7,bal=1|dp|More than 2,000 temples stand on the plain.|Kings once built over 10,000 here.
+*Shwedagon Pagoda|Yangon, Myanmar|16.798,96.150|stupa:c=#e6b23a,n=9,gold=1|cp|It is covered in gold.|Its tip is set with thousands of diamonds.
+Inle Lake|Shan State, Myanmar|20.550,96.916|lagoon:s=stilt|iwm|Fishermen row with one leg.|Gardens float on the water.
+*Petronas Towers|Kuala Lumpur, Malaysia|3.158,101.712|sky:s=twin,c=#c3d0d4,h=18|ckpu|They are the tallest twin towers in the world.|A skybridge joins them at floors 41 and 42.
+Batu Caves|Selangor, Malaysia|3.237,101.684|statue:s=murugan,c=#e2b23c,steps=1,cliff=1|cfp|A golden statue guards 272 rainbow steps.|The limestone caves are millions of years old.
+George Town|Penang, Malaysia|5.414,100.338|canal:c=#4f86b0/#e8c06a/#d98a6a/#8fb8a0,r=#b0583c,as=1,dry=1|cp|Street art hides around its old shophouses.|Its food mixes Malay, Chinese and Indian cooking.
+Mount Kinabalu|Sabah, Malaysia|6.075,116.558|mount:h=12,c=#8c8f94,sn=0,jag=1|gfm|It is one of the highest peaks in South-East Asia.|Thousands of plant species grow on its slopes.
+*Gardens by the Bay|Singapore|1.282,103.864|mod:s=super|gwkp|Its Supertrees rise as high as 50 metres.|They light up and play music every night.
+Marina Bay Sands|Singapore|1.283,103.860|sky:s=boat,c=#c9d6da,h=11|cwkp|A park shaped like a ship sits on three towers.|The merlion statue faces it across the bay.
+*Borobudur|Java, Indonesia|-7.608,110.204|stupa:c=#8f8778,ter=1|gfmp|It is the largest Buddhist temple in the world.|72 bell-shaped stupas circle the top.
+Prambanan|Java, Indonesia|-7.752,110.491|prang:n=6,c=#8a8072,thin=1|gpt|It was built in the 9th century for Hindu gods.|Dancers perform the Ramayana here at night.
+Mount Bromo|Java, Indonesia|-7.942,112.953|volc:s=crater,c=#8a7a70|dm|It sits inside a wide sea of volcanic sand.|Local people throw offerings into the crater.
+Ulun Danu Beratan|Bali, Indonesia|-8.275,115.166|pag:t=11,c=#8a5a3f,r=#3f3630,meru=1|iwmf|This temple honours the goddess of the lake.|It appears on the 50,000 rupiah note.
+Tegalalang Rice Terraces|Bali, Indonesia|-8.431,115.279|ter:s=rice,c=#7fb04e|gpf|Farmers share water through an old system called subak.|The steps follow the curve of the valley.
+Tanah Lot|Bali, Indonesia|-8.621,115.087|perch:c=#7d6a58,r=#3f3630,h=3,b=meru|iw|This sea temple is cut off at high tide.|Holy snakes are said to guard it.
+Komodo Island|Indonesia|-8.550,119.450|safari:a=dragon,s=dry|dwm|Komodo dragons are the largest lizards alive.|They can grow about three metres long.
+*Raja Ampat|West Papua, Indonesia|-0.550,130.650|karst:n=20,h=4,c=#7f9a68,sea=1|iw|It has more kinds of coral than almost anywhere on Earth.|Its name means "four kings".
+Chocolate Hills|Bohol, Philippines|9.830,124.139|canyon:s=domes,c=#a8894e|gf|More than 1,200 round hills cover the island.|They turn brown in the dry season.
+Banaue Rice Terraces|Ifugao, Philippines|16.920,121.058|ter:s=rice,c=#86a852|gmf|Ifugao people carved them from the mountains.|They are watered by streams from the forest above.
+El Nido|Palawan, Philippines|11.180,119.390|karst:n=12,h=8,c=#6f7470,sea=1,beach=1|iwp|Hidden lagoons lie between its cliffs.|Some can only be entered by kayak.
+Bandar Seri Begawan Mosque|Brunei|4.889,114.939|mosque:m=1,c=#f6f1e4,d=#e0ae3c,s=.9|gwp|The Omar Ali Saifuddien Mosque has a golden dome.|A stone boat floats in its lagoon.
+Christ Statue of Dili|Dili, Timor-Leste|-8.522,125.608|statue:s=christ,c=#c9a27a|wh|The statue stands on a globe above the sea.|About 570 steps lead up to it.
+*Sydney Opera House|Sydney, Australia|-33.857,151.215|sails|wk|Its shells are covered in over a million tiles.|It opened in 1973, ten years late.
+Sydney Harbour Bridge|Sydney, Australia|-33.852,151.211|bridge:s=steel,c=#7f8a90|wk|Locals call it "the Coathanger".|People can climb to the top of its arch.
+*Uluru|Northern Territory, Australia|-25.344,131.037|canyon:s=uluru,c=#c4583a|d|The rock is sacred to the Anangu people.|Climbing it has been banned since 2019.
+*Great Barrier Reef|Queensland, Australia|-18.286,147.700|reef|iw|It is the largest living structure on Earth.|It stretches for about 2,300 kilometres.
+Twelve Apostles|Victoria, Australia|-38.666,143.105|fjord:s=stack,c=#dcae6c|w|There are fewer than twelve stacks left today.|The sea is still wearing them away.
+Whitehaven Beach|Whitsundays, Australia|-20.282,149.040|lagoon:s=swirl|iwp|Its sand is almost pure white silica.|Tides swirl the sand into new patterns.
+Pinnacles Desert|Western Australia|-30.606,115.158|canyon:s=pins,c=#e0b45c|d|Thousands of limestone spires stand in the sand.|They formed from ancient seashells.
+Cradle Mountain|Tasmania, Australia|-41.685,145.951|mount:h=9,c=#7d7f84,sn=.2,jag=1|gwf|Wombats graze near its trails.|Some of its pines live over a thousand years.
+Bungle Bungles|Western Australia|-17.480,128.380|canyon:s=hives,c=#cf7a45|dp|These striped domes look like beehives.|Most of the world only learned of them in the 1980s.
+*Milford Sound|Fiordland, New Zealand|-44.642,167.897|fjord:s=fjord,c=#56705a|wm|It is one of the wettest places in the world.|New waterfalls appear after every rain.
+*Hobbiton|Matamata, New Zealand|-37.872,175.683|vill:hob=1,c=#8fb058,n=11|ghtw|The film set sits on a working sheep farm.|It has more than 40 round-doored homes.
+Tongariro|New Zealand|-39.200,175.580|volc:s=lake,c=#8a5a48|dm|Emerald lakes lie beside its craters.|The mountains were a gift to the nation from a Māori chief.
+Aoraki / Mount Cook|New Zealand|-43.595,170.142|mount:h=15,c=#8b95a8,sn=.95,sh=.7|gwm|It is the highest mountain in New Zealand.|Its night sky is protected from city lights.
+Moeraki Boulders|Otago, New Zealand|-45.345,170.826|stones:s=balls|wd|These round stones took millions of years to form.|Legend says they are baskets from a wrecked canoe.
+Waitomo Glowworm Caves|Waikato, New Zealand|-38.261,175.104|ice:s=glow|gf|Thousands of tiny glowworms light the cave roof.|They glow to attract insects to eat.
+*Bora Bora|French Polynesia|-16.500,-151.740|lagoon:s=hut,pk=1|iwpm|An old volcano rises inside a blue lagoon.|It was one of the first places with overwater bungalows.
+Moorea|French Polynesia|-17.540,-149.830|lagoon:s=beach,pk=1|iwpm|Its sharp peaks drop into two deep bays.|Pineapples grow in the valley between them.
+Fiji Islands|Mamanuca, Fiji|-17.680,177.110|lagoon:s=hut|iwp|Fiji has more than 300 islands.|Its soft corals are famous among divers.
+Mount Yasur|Tanna, Vanuatu|-19.530,169.440|volc:s=crater,c=#4f4644,lava=1|dm|It has erupted almost constantly for centuries.|Captain Cook saw its glow in 1774.
+Nan Madol|Pohnpei, Micronesia|6.844,158.335|stones:s=logs|iwp|This ruined city was built on a coral reef.|Its walls are stacked from basalt columns.
+Rock Islands|Palau|7.160,134.380|karst:n=16,h=3.5,c=#6f8f60,sea=1,mush=1|iw|One lake here is full of golden jellyfish.|The sea has undercut the islands like mushrooms.
+Samoa To Sua Trench|Upolu, Samoa|-14.031,-171.440|reef:s=hole,c=#6f8a52|gpw|This swimming hole is about 30 metres deep.|A long ladder leads down to the water.
+*Easter Island|Rapa Nui, Chile|-27.126,-109.277|statue:s=moai,c=#8a8274|ghw|Nearly 1,000 moai were carved here.|Most of them face inland, watching over the people.
+*Great Pyramid of Giza|Giza, Egypt|29.979,31.134|pyr:n=3,c=#e0b878,sphinx=1|dp|It was the tallest building on Earth for about 3,800 years.|It holds about 2.3 million blocks.
+*Abu Simbel|Aswan, Egypt|22.337,31.626|cut:s=colossi,c=#d9a468|dw|Four giant statues of Ramesses II guard the door.|The whole temple was moved uphill in the 1960s.
+Karnak Temple|Luxor, Egypt|25.719,32.657|ruin:c=#ddb478,n=16,tall=1,ob=1|dpa|Its great hall has 134 giant columns.|Pharaohs added to it for about 2,000 years.
+Valley of the Kings|Luxor, Egypt|25.740,32.601|cut:s=caves,c=#e0b678|dm|Tutankhamun's tomb was found here in 1922.|More than 60 tombs have been found.
+Philae Temple|Aswan, Egypt|24.025,32.884|ruin:c=#d9b078,n=10,pyl=1|iwp|This island temple honours the goddess Isis.|It was moved to save it from rising water.
+White Desert|Farafra, Egypt|27.370,28.120|canyon:s=mush,c=#f3ead8|d|Wind carved chalk into mushrooms and animals.|It was once the floor of a sea.
+Pyramids of Meroë|Sudan|16.938,33.749|pyr:n=9,c=#b5764a,st=1.7|d|Sudan has more pyramids than Egypt.|Kings and queens of Kush were buried here.
+*Djenné Mosque|Djenné, Mali|13.905,-4.555|mud:s=djenne,c=#c9925c|da|It is the largest mud-brick building in the world.|The whole town replasters it at a yearly festival.
+Timbuktu|Mali|16.773,-3.007|mud:s=djenne,c=#d3a670,sm=1|da|It was a rich centre of trade and learning.|Families saved hundreds of thousands of old books.
+Agadez Mosque|Agadez, Niger|16.974,7.990|mud:s=agadez,c=#b9754a|da|Its mud minaret is about 27 metres tall.|Wooden beams stick out for people to climb.
+Leptis Magna|Libya|32.638,14.290|ruin:c=#e3c48c,n=12,ar=1|dwp|It was one of the grandest Roman cities in Africa.|Emperor Septimius Severus was born here.
+*El Djem|Tunisia|35.296,10.707|colos:c=#dca85e,ru=1|da|It is one of the largest Roman arenas ever built.|It stands in the middle of a small town.
+Sidi Bou Said|Tunis, Tunisia|36.870,10.341|vill:c=#fbf9f2,d=#3a78b8,n=22,s=1|wyp|Every house here is painted white and blue.|Painters like Paul Klee loved its light.
+Tassili n'Ajjer|Algeria|25.500,9.000|canyon:s=pins,c=#c4774a,big=1|d|Thousands of rock paintings show a green Sahara.|Some are over 8,000 years old.
+Djémila|Algeria|36.321,5.737|ruin:c=#d9bd8c,n=12,ar=1|ghm|This Roman town sits high in the mountains.|Its name means "beautiful" in Arabic.
+*Chefchaouen|Morocco|35.169,-5.264|vill:c=#6fa8dc/#8fc0e8/#4f8ccc/#bcdcf0,n=28,s=1|gm|Almost every wall is painted blue.|Nobody is quite sure why.
+*Aït Benhaddou|Ouarzazate, Morocco|31.047,-7.132|mud:s=kasbah,c=#c47f52|dpwm|Caravans stopped here on the way to Marrakesh.|Many films and shows have been made here.
+Hassan II Mosque|Casablanca, Morocco|33.608,-7.633|mosque:m=1,c=#e9ddc0,d=#3f8f78,sqm=1|wa|Part of it stands over the Atlantic Ocean.|Its minaret is about 200 metres tall.
+Jemaa el-Fnaa|Marrakesh, Morocco|31.626,-7.989|mud:s=market,c=#d08a62|cap|Storytellers and musicians fill the square at night.|The Koutoubia minaret watches over it.
+Merzouga Dunes|Sahara, Morocco|31.100,-3.970|dunes:c=#e08f4c,cam=1|d|The dunes of Erg Chebbi rise about 150 metres.|Camel trips end with a night in the desert.
+Mount Assekrem|Hoggar, Algeria|23.268,5.632|canyon:s=peaks,c=#9a6a52|dm|Its jagged peaks are old volcanic plugs.|A hermitage sits near the top.
+Île de Gorée|Dakar, Senegal|14.667,-17.398|canal:c=#d9694a/#e8b25a/#c8584a/#efcf9a,r=#a8583c|iwp|It is a place to remember the Atlantic slave trade.|Its colourful houses date from the 1700s and 1800s.
+African Renaissance Monument|Dakar, Senegal|14.722,-17.495|statue:s=trio,c=#a8764a|wha|It is taller than the Statue of Liberty without its base.|A family steps forward together toward the sea.
+Cape Coast Castle|Ghana|5.103,-1.241|castle:n=4,c=#f6f1e6,r=#c4603f,low=1|wap|Enslaved people were held here before the sea crossing.|It is now a museum of memory.
+Ganvié|Benin|6.466,2.417|lagoon:s=stilt|iw|About 20,000 people live here on stilts over a lake.|Children often go to school by boat.
+Larabanga Mosque|Ghana|9.220,-1.860|mud:s=djenne,c=#f3e8d4,sm=1|dt|It is one of the oldest mosques in West Africa.|Wooden posts strengthen its mud walls.
+Basilica of Our Lady of Peace|Yamoussoukro, Ivory Coast|6.811,-5.297|dome:c=#efe6d2,d=#c9d2d4,w=12|gpt|It is one of the largest churches in the world.|It was modelled on St Peter's in Rome.
+Zuma Rock|Niger State, Nigeria|9.130,7.234|canyon:s=uluru,c=#7d7468,tall=1|gt|It rises about 300 metres above the plain.|Many people see a face on its side.
+Mount Cameroon|Cameroon|4.217,9.173|volc:s=crater,c=#6f7a58|gfm|It is one of Africa's largest volcanoes.|Runners race to the top each year.
+Ennedi Arches|Chad|16.740,22.250|canyon:s=arch,c=#c98050|d|Aloba Arch is one of the largest natural arches on Earth.|Desert crocodiles live in a hidden pool nearby.
+*Lalibela|Ethiopia|12.032,39.041|cut:s=lali,c=#b8644a|gt|Eleven churches were carved down into solid rock.|One is shaped like a cross.
+Danakil Depression|Dallol, Ethiopia|14.242,40.300|volc:s=acid|d|It is one of the hottest places on Earth.|Acid pools glow yellow and green.
+Simien Mountains|Ethiopia|13.180,38.070|fjord:s=scarp,c=#8a8a5a|gm|Grass-eating gelada monkeys live on the cliffs.|Some drops are over 1,000 metres.
+Blue Nile Falls|Tis Abay, Ethiopia|11.490,37.587|falls:w=14,h=6,c=#6f7f4e|gf|Its local name means "great smoke".|A rainbow often hangs in the spray.
+Lake Assal|Djibouti|11.660,42.400|dunes:s=salt,c=#8f8478|dwm|It is the lowest point in Africa.|Its shore is white with salt.
+*Maasai Mara|Kenya|-1.490,35.140|safari:a=giraffe/elephant/zebra,s=sav|gh|Over a million wildebeest cross into the reserve each year.|Hot air balloons float over the plains at dawn.
+Lake Nakuru|Kenya|-0.360,36.090|safari:a=flamingo,s=lake|gwm|Flamingos turn the shore pink.|Tiny algae in the water give them their colour.
+Lamu Old Town|Kenya|-2.270,40.902|canal:c=#f2ead8/#e6d8bc/#f7f2e6,r=#a8895e,dry=0,flat=1|wp|Donkeys carry goods through its narrow lanes.|It is one of the oldest Swahili towns.
+*Mount Kilimanjaro|Tanzania|-3.076,37.353|mount:h=14,c=#7f7a86,sn=.35,wide=1,sav=1|gh|It is the highest mountain in Africa.|Its ice fields are shrinking fast.
+*Serengeti|Tanzania|-2.333,34.833|safari:a=elephant/lion/giraffe,s=sav|gh|Its name comes from a Maasai word for endless plains.|It is home to about 3,000 lions.
+Ngorongoro Crater|Tanzania|-3.200,35.500|safari:a=zebra/elephant/rhino,s=crater|gm|It is the largest unbroken volcanic crater in the world.|About 25,000 large animals live inside.
+Stone Town|Zanzibar, Tanzania|-6.162,39.187|mud:s=stone,c=#e6dac2|wpa|It was a centre of the spice trade.|Its carved wooden doors are studded with brass.
+Bwindi Forest|Uganda|-1.050,29.650|safari:a=gorilla,s=jungle|gfm|About half of all mountain gorillas live here.|The forest is over 25,000 years old.
+Murchison Falls|Uganda|2.278,31.686|falls:w=4,h=8,c=#6a7a4e|gfh|The Nile squeezes through a gap about seven metres wide.|Hippos and crocodiles rest below the falls.
+Volcanoes National Park|Rwanda|-1.470,29.530|mount:h=9,c=#5f7f56,sn=0,n=3|gfm|Dian Fossey studied gorillas here.|Eight volcanoes line the border.
+Mount Nyiragongo|DR Congo|-1.520,29.250|volc:s=crater,c=#4f4a48,lava=1|gfm|Its crater has held a huge lake of lava.|It rises above the city of Goma.
+*Victoria Falls|Zambia and Zimbabwe|-17.924,25.856|falls:w=20,h=8,c=#6f7a56,mist=1|gf|Its local name means "the smoke that thunders".|The curtain of water is about 1.7 kilometres wide.
+Great Zimbabwe|Zimbabwe|-20.268,30.934|stones:s=zim|gth|This stone city gave the country its name.|Its walls were built without mortar.
+Okavango Delta|Botswana|-19.300,22.900|safari:a=elephant/hippo,s=lake|gwp|This river ends in the desert, not in the sea.|Its floods arrive in the dry season.
+*Deadvlei|Sossusvlei, Namibia|-24.760,15.292|dunes:c=#d9693c,dead=1|d|The dead trees here are about 900 years old.|It is so dry that they never rotted.
+Fish River Canyon|Namibia|-27.590,17.600|canyon:s=gorge,c=#a8765a|d|It is one of the largest canyons in the world.|The river below flows for only part of the year.
+*Table Mountain|Cape Town, South Africa|-33.963,18.404|canyon:s=table,c=#8a8a7a|wbk|Clouds that spill over it are called the tablecloth.|It has more plant species than the whole of Britain.
+Bo-Kaap|Cape Town, South Africa|-33.921,18.415|canal:c=#e85a7a/#4fb0a8/#f0b83c/#7a6fc0/#e8763c,r=#f4ecd8,dry=1,flat=1|ch|Its houses are painted in bright colours.|It is the home of the Cape Malay community.
+Blyde River Canyon|Mpumalanga, South Africa|-24.571,30.801|canyon:s=rond,c=#a8684a|gwf|Three rock towers here look like round huts.|It is one of the greenest canyons on Earth.
+*Avenue of the Baobabs|Morondava, Madagascar|-20.251,44.419|grove:s=baobab|dt|Some of these trees are hundreds of years old.|Local people call the baobab "mother of the forest".
+Tsingy de Bemaraha|Madagascar|-18.667,44.750|karst:n=40,h=6,c=#8f9294,sharp=1|gf|Its name means "where one cannot walk barefoot".|Lemurs leap between the stone needles.
+Le Morne|Mauritius|-20.456,57.309|lagoon:s=morne|iwp|Escaped slaves once hid on this mountain.|Sand sliding offshore looks like an underwater waterfall.
+*Anse Source d'Argent|La Digue, Seychelles|-4.372,55.827|lagoon:s=granite|iwp|Smooth granite boulders frame the beach.|These are some of the oldest ocean islands in the world.
+Piton de la Fournaise|Réunion|-21.244,55.709|volc:s=crater,c=#5a4f4c,lava=1|dm|It is one of the most active volcanoes on Earth.|Its lava sometimes crosses the coast road.
+*Statue of Liberty|New York, United States|40.689,-74.045|statue:s=liberty,c=#7fb5a0|iwk|France gave it to the United States in 1886.|Its copper skin turned green with time.
+*Empire State Building|New York, United States|40.748,-73.986|sky:s=deco,c=#d9cbb0,h=18|ck|It was built in only 410 days.|Lightning strikes it about 20 times a year.
+Brooklyn Bridge|New York, United States|40.706,-73.997|bridge:s=brook,c=#c9ac84|wk|Emily Roebling guided its building when her husband fell ill.|Elephants walked across to prove it was safe.
+Times Square|New York, United States|40.758,-73.985|sky:s=block,c=#b9c3cc,h=11|ck|Its giant screens never go dark.|A ball drops here every New Year's Eve.
+*Golden Gate Bridge|San Francisco, United States|37.820,-122.478|bridge:s=sus,c=#d0502f|whm|Its colour is called International Orange.|Fog often hides the deck below its towers.
+Sather Tower|Berkeley, United States|37.872,-122.258|camp:c=#e9e2d0,r=#cfc8b6,h=13,clk=1|gfbh|Berkeley students call it the Campanile.|A set of 61 bells plays from the top.
+*Grand Canyon|Arizona, United States|36.057,-112.143|canyon:s=gorge,c=#c8714a|df|The Colorado River carved it over millions of years.|Its lowest rocks are almost two billion years old.
+*Monument Valley|Utah, United States|36.998,-110.098|canyon:s=mesa,c=#c4603c|d|This is Navajo land.|Its red buttes star in many Western films.
+Antelope Canyon|Arizona, United States|36.862,-111.374|canyon:s=slot,c=#d9763f|d|Flash floods carved these smooth walls.|Beams of sunlight reach the floor at midday.
+Delicate Arch|Utah, United States|38.744,-109.499|canyon:s=arch,c=#d3713f|dm|It appears on Utah's licence plates.|The park around it has over 2,000 arches.
+*Yellowstone|Wyoming, United States|44.525,-110.838|volc:s=prism|gf|Grand Prismatic is the largest hot spring in the country.|Bacteria paint its rainbow rings.
+Old Faithful|Wyoming, United States|44.460,-110.828|volc:s=geyser|gf|It erupts about every hour and a half.|Yellowstone was the world's first national park.
+*Yosemite Valley|California, United States|37.745,-119.593|falls:w=3,h=13,c=#a9a69c,yos=1|gfm|El Capitan is a single wall about 900 metres high.|Yosemite Falls is fed by melting snow.
+Sequoia Grove|California, United States|36.582,-118.751|grove:s=red|gf|General Sherman is the largest tree on Earth.|It is over 2,000 years old.
+Mount Rushmore|South Dakota, United States|43.879,-103.459|statue:s=rush,c=#c9beab|gf|Four presidents' faces are carved about 18 metres high.|The hills are sacred to the Lakota people.
+*United States Capitol|Washington, D.C.|38.890,-77.009|dome:c=#f6f3ea,d=#f6f3ea,w=12|gtu|Its cast-iron dome was finished during the Civil War.|A statue called Freedom stands on top.
+Lincoln Memorial|Washington, D.C.|38.889,-77.050|greek:n=10,c=#f3eee2,flat=1|gtu|Its 36 columns stand for the states when Lincoln died.|Martin Luther King Jr. spoke here in 1963.
+Niagara Falls|United States and Canada|43.079,-79.075|falls:w=18,h=6,c=#7a806c,shoe=1|gt|Three waterfalls make up Niagara.|Boats carry people right into the mist.
+Gateway Arch|St. Louis, United States|38.625,-90.185|arch:s=gateway,c=#cfd8dc|gwk|At 192 metres it is the tallest arch in the world.|Tiny trams ride up inside its legs.
+Cloud Gate|Chicago, United States|41.883,-87.623|mod:s=bean|ck|People call it "the Bean".|Its steel plates are polished so no seams show.
+Willis Tower|Chicago, United States|41.879,-87.636|sky:s=bundle,c=#4d5862,h=18|ckw|It was the tallest building in the world for almost 25 years.|Glass boxes stick out from the 103rd floor.
+Space Needle|Seattle, United States|47.620,-122.349|sky:s=needle,c=#f0ebdf,h=13,sau=1|gkw|It was built for the 1962 World's Fair.|A glass floor turns slowly at the top.
+Hollywood Sign|Los Angeles, United States|34.134,-118.322|mod:s=sign|dph|It first read "Hollywoodland" to sell houses.|Each letter is about 14 metres tall.
+*Las Vegas Strip|Nevada, United States|36.115,-115.173|sky:s=vegas,c=#e0a860,h=11|cpk|Copies of world landmarks line the street.|It is one of the brightest places seen from space.
+French Quarter|New Orleans, United States|29.959,-90.065|canal:c=#e0a07a/#8fb8a8/#e8c878/#c87a8a,r=#6a5a54,dry=1,flat=1|ct|Jazz was born in this city.|Iron lace balconies hang over the streets.
+Kennedy Space Center|Florida, United States|28.573,-80.649|mod:s=rocket|gwp|Apollo 11 left for the Moon from here in 1969.|Rockets still launch from this coast.
+Horseshoe Bend|Arizona, United States|36.879,-111.510|canyon:s=bend,c=#cf7a4c|d|The Colorado River makes a sharp loop here.|The drop is about 300 metres.
+Mesa Verde|Colorado, United States|37.184,-108.473|cut:s=cliffh,c=#d9ac72|gf|Pueblo people built homes under this cliff.|Cliff Palace had about 150 rooms.
+Mount Rainier|Washington, United States|46.852,-121.760|mount:h=14,c=#7d879c,sn=.8,wide=1|gfw|This volcano feeds five major rivers.|Wildflowers fill its meadows in summer.
+*Denali|Alaska, United States|63.069,-151.007|mount:h=16,c=#8590a8,sn=1|sfw|It is the highest mountain in North America.|Its name means "the high one".
+Nā Pali Coast|Kauai, Hawaii|22.170,-159.640|fjord:s=scarp,c=#6a8a4c|wp|No roads cross these green cliffs.|Films like Jurassic Park were shot here.
+*Kīlauea|Big Island, Hawaii|19.421,-155.287|volc:s=crater,c=#4d4442,lava=1|gfp|It is one of the most active volcanoes in the world.|It is home to Pele, goddess of fire, in Hawaiian belief.
+*Banff and Moraine Lake|Alberta, Canada|51.322,-116.186|fjord:s=lake,c=#8590a0,ten=1|gwfm|Ground-up rock makes the lake bright blue.|Ten peaks stand around it.
+CN Tower|Toronto, Canada|43.643,-79.387|sky:s=needle,c=#d5d4cc,h=20|ckw|It was the world's tallest tower for over 30 years.|Brave visitors can walk around its edge.
+Château Frontenac|Quebec City, Canada|46.812,-71.205|castle:n=5,c=#b9744e,r=#5f9a86,hotel=1|gwb|It is said to be the most photographed hotel in the world.|Old Quebec still has its city walls.
+Peggy's Cove|Nova Scotia, Canada|44.492,-63.918|camp:s=light,c=#fbf7ee,r=#c8432f|w|The lighthouse has stood here since 1915.|Smooth granite was left bare by glaciers.
+Haida Gwaii|British Columbia, Canada|52.095,-131.220|statue:s=totem,c=#a8764e|gwf|Old totem poles still stand facing the sea.|The islands are sometimes called Canada's Galápagos.
+Northern Lights at Yellowknife|Northwest Territories, Canada|62.454,-114.372|ice:s=igloo|snf|The aurora can be seen here on most clear winter nights.|The land is flat, so the whole sky shows.
+Churchill Polar Bears|Manitoba, Canada|58.768,-94.165|safari:a=polar,s=snow|snw|Polar bears gather here every autumn.|They wait for the sea to freeze.
+Dawson City|Yukon, Canada|64.060,-139.433|canal:c=#d98a5a/#8fb0a0/#e0c070/#c8604a,r=#6a5a54,dry=1,flat=1,wood=1|gfm|Gold seekers rushed here in 1898.|Its wooden sidewalks remain.
+*Ilulissat Icefjord|Greenland|69.200,-50.200|ice:s=berg|sw|One of the fastest glaciers in the world ends here.|Icebergs as big as buildings drift past town.
+*Chichén Itzá|Yucatán, Mexico|20.683,-88.569|step:l=9,c=#d6c8a6,top=1|gf|At the equinox a snake of shadow slides down the steps.|The pyramid works as a calendar with 365 steps.
+*Teotihuacan|Mexico|19.692,-98.844|step:l=5,c=#b9936c,s=.7,av=1|dh|The Pyramid of the Sun is one of the largest in the world.|Nobody knows who founded the city.
+Palace of Fine Arts|Mexico City, Mexico|19.435,-99.141|dome:c=#f4ead6,d=#e09a3c,w=9|ctk|Its heavy marble makes it sink a little each year.|Murals by Diego Rivera hang inside.
+Tulum|Quintana Roo, Mexico|20.215,-87.429|step:l=2,c=#cfc4ae,s=.9,top=1,cl=1|wp|This walled Maya city faces the sea.|It guided trading canoes through the reef.
+Guanajuato|Mexico|21.018,-101.255|vill:c=#e8674a/#f0b83c/#4fa0a8/#d9698a/#8fb85a,n=32,s=1|dm|Its roads run through old mining tunnels.|One alley is so narrow that couples can kiss across it.
+Palenque|Chiapas, Mexico|17.484,-92.046|step:l=6,c=#cabf9f,top=1|gf|King Pakal's tomb was hidden under a pyramid.|Most of the city still lies under the jungle.
+Hierve el Agua|Oaxaca, Mexico|16.866,-96.276|volc:s=pamuk,c=#d8cbb0|dm|These "frozen waterfalls" are made of minerals.|Its pools sit on the cliff edge.
+Cabo Arch|Los Cabos, Mexico|22.875,-109.896|fjord:s=arch,c=#d3aa72|wp|Two seas meet at this rock arch.|Sea lions rest on the stones nearby.
+*Tikal|Petén, Guatemala|17.222,-89.624|step:l=8,c=#bfb79c,s=1.9,top=1,comb=1|gf|Its temples rise above the jungle canopy.|It appeared as a rebel base in Star Wars.
+Lake Atitlán|Guatemala|14.690,-91.200|mount:h=10,c=#5f8066,sn=0,n=3|gwf|Three volcanoes stand around the lake.|Each village has its own woven patterns.
+Antigua Guatemala|Guatemala|14.557,-90.734|canal:c=#e8b040/#c8553c/#f0dcae/#6f9ab0,r=#b8603f,dry=1,flat=1|cm|A yellow arch crosses its main street.|Carpets of coloured sawdust cover it at Easter.
+*Great Blue Hole|Belize|17.316,-87.535|reef:s=hole|iw|This underwater sinkhole is over 120 metres deep.|It formed as a dry cave in the ice age.
+Copán|Honduras|14.837,-89.142|step:l=5,c=#a8a888,top=0|gf|One staircase holds the longest known Maya text.|Scarlet macaws fly over the ruins.
+Santa Ana Volcano|El Salvador|13.853,-89.630|volc:s=lake,c=#7f7a68|gfm|A green sulphur lake steams in its crater.|It is the highest volcano in the country.
+Granada|Nicaragua|11.930,-85.954|dome:c=#efb63f,d=#c8553c,w=7|cpwm|It is one of the oldest colonial cities in the Americas.|Its yellow cathedral faces a shady park.
+Arenal Volcano|Costa Rica|10.463,-84.703|mount:h=11,c=#5f7a5c,sn=0,fuji=1|gfw|It erupted almost daily from 1968 to 2010.|Hot springs flow at its foot.
+*Panama Canal|Panama|9.017,-79.592|bridge:s=lock,c=#cfc8b4|gwf|Locks lift ships 26 metres above the sea.|It saves ships a long trip around South America.
+*Old Havana|Havana, Cuba|23.136,-82.351|canal:c=#e8a0a0/#7fc0b8/#f0d070/#e0885a/#a8b8d8,r=#a8583c,dry=1,flat=1,car=1|cp|Classic cars from the 1950s still cruise the streets.|Music pours from open doors.
+Viñales Valley|Cuba|22.620,-83.720|karst:n=9,h=5,c=#6f8f58|gp|Round limestone hills rise from tobacco fields.|Farmers still plough with oxen.
+Citadelle Laferrière|Haiti|19.573,-72.244|perch:c=#b59a78,r=#a8553c,h=6,b=fort|gfm|Freed people built it to guard their new nation.|It is one of the largest forts in the Americas.
+Pitons|Saint Lucia|13.810,-61.065|mount:h=9,c=#5f8a5a,sn=0,n=2,sh=1|wpf|Two volcanic spires rise straight from the sea.|Rainforest covers their sides.
+Old San Juan|Puerto Rico|18.466,-66.110|castle:n=4,c=#d9bd8a,r=#d9bd8a,low=1|wbp|El Morro fort guarded the bay for centuries.|Blue stones pave the old streets.
+Willemstad|Curaçao|12.105,-68.935|canal:c=#f0b03c/#4fa8c0/#e8704a/#f4d8a0/#8fc08a,r=#b8503c,g=1|wp|Dutch gables here wear Caribbean colours.|A floating bridge swings open for ships.
+Dunn's River Falls|Ocho Rios, Jamaica|18.415,-77.137|falls:w=6,h=5,c=#8a9a6a,n=4|gpw|This waterfall flows right onto a beach.|Visitors climb it hand in hand.
+*Machu Picchu|Peru|-13.163,-72.545|ter:s=machu,c=#c9c0a4|gmf|The Inca built it high in the Andes around 1450.|Its stones fit so well that no mortar was needed.
+Rainbow Mountain|Vinicunca, Peru|-13.869,-71.303|canyon:s=stripe,c=#c86a5a,high=1|dm|Melting ice revealed its stripes.|It stands above 5,000 metres.
+Cusco|Peru|-13.517,-71.979|cath:t=2,c=#c99a70,r=#b8603f,sm=1|cbm|It was the capital of the Inca Empire.|Spanish churches stand on Inca walls.
+*Nazca Lines|Peru|-14.739,-75.130|dunes:s=nazca,c=#d3a877|dm|Giant drawings show a hummingbird, a monkey and more.|They are best seen from the air.
+Huacachina|Ica, Peru|-14.087,-75.763|dunes:c=#e6bd80,oasis=1|d|This tiny oasis is ringed by huge dunes.|People ride boards down the sand.
+Lake Titicaca|Uros Islands, Peru|-15.820,-69.970|lagoon:s=reed|iwm|The Uros people live on islands woven from reeds.|It is the highest lake used by large boats.
+*Salar de Uyuni|Bolivia|-20.134,-67.489|dunes:s=mirror|dm|It is the largest salt flat in the world.|A little rain turns it into a giant mirror.
+Tiwanaku|Bolivia|-16.554,-68.673|arch:s=sun,c=#b98d6c|dm|Its Gate of the Sun was carved from a single stone.|The city thrived long before the Inca.
+*Christ the Redeemer|Rio de Janeiro, Brazil|-22.952,-43.211|statue:s=christ,c=#e9e4d6,hill=1|gfwm|The statue is 30 metres tall with arms 28 metres wide.|Lightning hits it several times a year.
+Sugarloaf Mountain|Rio de Janeiro, Brazil|-22.949,-43.155|canyon:s=loaf,c=#8a7f74|wbp|A cable car has run to the top since 1912.|It guards the mouth of the bay.
+*Iguazu Falls|Brazil and Argentina|-25.695,-54.437|falls:w=20,h=8,c=#7a6a48,n=2,mist=1|gfp|About 275 separate falls line the river.|The largest is called the Devil's Throat.
+*Amazon Rainforest|Manaus, Brazil|-3.100,-60.500|safari:a=macaw/jaguar,s=jungle|gwf|It holds about one in ten known species.|Two rivers meet near Manaus and flow side by side without mixing.
+Lençóis Maranhenses|Brazil|-2.530,-43.120|dunes:c=#f7f0e0,lag=1|d|Rain fills blue lagoons between white dunes.|Fish somehow appear in them each year.
+Cathedral of Brasília|Brasília, Brazil|-15.798,-47.876|mod:s=crown|gt|Sixteen curved columns reach for the sky.|Oscar Niemeyer designed it.
+Pelourinho|Salvador, Brazil|-12.972,-38.508|canal:c=#6fb0d0/#f0b850/#e8848a/#a8c878/#e88a50,r=#b8583c,dry=1|cpb|Drummers fill the streets with samba-reggae.|It was the first capital of colonial Brazil.
+*Perito Moreno Glacier|Patagonia, Argentina|-50.496,-73.050|ice:s=glacier,lake=1|swm|Huge pieces of ice crash into the lake.|It is one of the few glaciers that stayed stable for long.
+Mount Fitz Roy|Patagonia, Argentina|-49.271,-73.043|canyon:s=peaks,c=#a89a94,snow=1|gfw|Its first name, Chaltén, means "smoking mountain".|Clouds often cling to its sharp tip.
+La Boca|Buenos Aires, Argentina|-34.639,-58.363|canal:c=#e8573c/#f0c03c/#3f8fc0/#5fae6a/#e88ab0,r=#8a8f94,dry=1,flat=1|ct|Sailors painted homes with leftover ship paint.|Tango dancers perform in the street.
+Ushuaia|Tierra del Fuego, Argentina|-54.807,-68.304|camp:s=light,c=#c8432f,r=#3a3f44,isl=1|iwm|It is known as the city at the end of the world.|Ships leave here for Antarctica.
+Valley of the Moon|Atacama, Chile|-22.920,-68.290|canyon:s=stripe,c=#c99a70|dm|The Atacama is one of the driest places on Earth.|Scientists test Mars rovers here.
+*Torres del Paine|Patagonia, Chile|-50.942,-72.990|canyon:s=peaks,c=#a8998c,snow=1|gwm|Three granite towers rise above the lake.|Pumas hunt guanacos on the grassland.
+Valparaíso|Chile|-33.042,-71.627|vill:c=#e8a04a/#4f9ab8/#d9604a/#8fb86a/#e0c060,n=30,s=1|wh|Old lifts called ascensores climb the hills.|Murals cover its walls and stairs.
+Marble Caves|Chile Chico, Chile|-46.658,-72.627|fjord:s=arch,c=#a8c8d8|wm|Lake water carved these swirling blue caves.|They are reached only by boat.
+*Galápagos Islands|Ecuador|-0.800,-91.100|safari:a=tortoise,s=volc|dwm|Its animals helped Darwin form his ideas on evolution.|Giant tortoises can live over 100 years.
+Cotopaxi|Ecuador|-0.684,-78.438|mount:h=13,c=#8a7a78,sn=.6,fuji=1|gm|It is one of the highest active volcanoes in the world.|Its cone is almost perfectly even.
+Las Lajas Sanctuary|Nariño, Colombia|0.805,-77.586|cath:t=1,c=#d5d3c8,r=#8a9aa4,br=1|gfm|This church is built on a bridge across a gorge.|It rises about 100 metres from the river.
+Cartagena|Colombia|10.424,-75.551|canal:c=#f0a83c/#e8745a/#4f98b8/#f2d8a0/#c85a7a,r=#b8583c,dry=1,flat=1|cpw|Thick walls once kept pirates out.|Bougainvillea spills from its balconies.
+El Peñón de Guatapé|Antioquia, Colombia|6.221,-75.179|canyon:s=loaf,c=#8f8a84|gwf|A zigzag stair of over 700 steps is wedged in a crack.|The top looks over a maze of lakes.
+*Angel Falls|Venezuela|5.968,-62.536|falls:w=2.4,h=16,c=#a8765a|gf|It is the tallest waterfall in the world.|Much of its water turns to mist before it lands.
+Mount Roraima|Venezuela, Guyana and Brazil|5.143,-60.762|canyon:s=table,c=#9a7a68|gf|Its flat top holds plants found nowhere else.|It helped inspire the novel The Lost World.
+Kaieteur Falls|Guyana|5.175,-59.480|falls:w=6,h=12,c=#8a6a4a|gf|It is one of the most powerful single-drop falls.|Tiny golden frogs live in plants beside it.
+Casapueblo|Punta del Este, Uruguay|-34.908,-55.045|vill:c=#fbf8f0,d=#fbf8f0,n=22,s=1|w|An artist shaped this white house by hand.|It took him about 36 years.
+*Lemaire Channel|Antarctic Peninsula|-65.070,-63.960|ice:s=penguin|swm|Its calm water mirrors the icy cliffs.|Penguins and seals rest on the floes.
+South Georgia|South Atlantic|-54.430,-36.500|ice:s=penguin|swm|Huge colonies of king penguins gather here.|Explorer Ernest Shackleton is buried on the island.

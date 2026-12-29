@@ -1,0 +1,24 @@
+{
+  "name": "window-seat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A painted 3D world map with 503 places you can step inside",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs",
+    "check": "node scripts/check-places.mjs",
+    "test": "esbuild scripts/test-models.mjs --bundle --platform=node --format=esm --outfile=.cache/test-models.mjs --log-level=warning && node .cache/test-models.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}
