@@ -1,27 +1,67 @@
-# Window Seat
+<div align="center">
 
-**A painted 3D map of the world, for anyone who can't travel it yet.**
+<a href="https://lisaliu060306-art.github.io/window-seat/"><img src="docs/title.webp" width="100%" alt="The Window Seat title screen: a plane window looking out on a changing painted scene, beside a menu of ticket-shaped buttons"></a>
 
-**[Open Window Seat](https://lisaliu060306-art.github.io/window-seat/)**
+<h1>Window Seat</h1>
 
-Window Seat puts 503 landmarks and natural wonders at their real locations on an illustrated map. Pick one and it opens like a short film. Then you can walk around, change the time of day, or step into one of 162 grand halls. It runs in the browser, and every scene is drawn by code.
+<b>A painted 3D map of the world, for anyone who can't travel it yet.</b>
 
-![The world map](docs/map.jpg)
+503 places at their real locations. 162 grand halls to step into.<br>Every scene is drawn by code.
 
-| | |
-|---|---|
-| ![Ha Long Bay at golden hour](docs/halongbay.jpg) Ha Long Bay | ![Inside Notre-Dame](docs/notredamedeparis.jpg) Notre-Dame, imagined interior |
-| ![A lantern-lit hall](docs/forbiddencity.jpg) Forbidden City, imagined interior | ![Lavender fields](docs/lavenderofvalensole.jpg) Valensole |
-| ![Aurora over igloos](docs/auroraoverlapland.jpg) Lapland | ![Red shrine gates](docs/fushimiinari.jpg) Fushimi Inari |
+<a href="https://lisaliu060306-art.github.io/window-seat/"><img src="docs/button-play.png" width="230" alt="Play now"></a>
+<a href="#how-to-play"><img src="docs/button-how.png" width="230" alt="How to play"></a>
+<a href="#add-a-place"><img src="docs/button-add.png" width="230" alt="Add a place"></a>
 
-## What you can do
+</div>
 
-- **Explore the map.** Zoom, search by name or country, filter by type, or press **Surprise me**.
-- **Watch the film.** Each place plays through several views with short captions.
-- **Walk around.** Use W A S D or the arrow keys and drag to look. Phones get on-screen arrows.
-- **Change the light.** Choose Morning, Golden or Night.
-- **Go inside** cathedrals, mosques, temples, palaces and ancient sites.
-- **Collect stamps** in your passport, save postcards, and find Pip, the small yellow bird hidden in every place.
+## Look outside
+
+Click a window to fly straight there.
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://lisaliu060306-art.github.io/window-seat/#halongbay"><img src="docs/halongbay.webp" width="250" alt="Ha Long Bay seen through a plane window"></a><br><b>Ha Long Bay</b><br>Vietnam</td>
+<td align="center" width="33%"><a href="https://lisaliu060306-art.github.io/window-seat/#fushimiinari"><img src="docs/fushimiinari.webp" width="250" alt="Fushimi Inari seen through a plane window"></a><br><b>Fushimi Inari</b><br>Japan</td>
+<td align="center" width="33%"><a href="https://lisaliu060306-art.github.io/window-seat/#auroraoverlapland"><img src="docs/auroraoverlapland.webp" width="250" alt="Lapland seen through a plane window"></a><br><b>Lapland</b><br>Finland</td>
+</tr>
+<tr>
+<td align="center" width="33%"><a href="https://lisaliu060306-art.github.io/window-seat/#lavenderofvalensole"><img src="docs/lavenderofvalensole.webp" width="250" alt="Valensole seen through a plane window"></a><br><b>Valensole</b><br>France</td>
+<td align="center" width="33%"><a href="https://lisaliu060306-art.github.io/window-seat/#tajmahal"><img src="docs/tajmahal.webp" width="250" alt="Taj Mahal seen through a plane window"></a><br><b>Taj Mahal</b><br>India</td>
+<td align="center" width="33%"><a href="https://lisaliu060306-art.github.io/window-seat/#venicegrandcanal"><img src="docs/venicegrandcanal.webp" width="250" alt="Venice seen through a plane window"></a><br><b>Venice</b><br>Italy</td>
+</tr>
+</table>
+
+## How to play
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="docs/how1.webp" width="250" alt="1. Pick a place"><br><b>1. Pick a place</b><br>Drag and zoom the map, search by name or country, or take a surprise flight.</td>
+<td align="center" width="33%"><img src="docs/how2.webp" width="250" alt="2. Watch the film"><br><b>2. Watch the film</b><br>Each place opens like a short film, with captions.</td>
+<td align="center" width="33%"><img src="docs/how3.webp" width="250" alt="3. Change the light"><br><b>3. Change the light</b><br>Switch between Morning, Golden and Night.</td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="docs/how4.webp" width="250" alt="4. Walk around"><br><b>4. Walk around</b><br>Use W A S D or the arrow keys, and drag to look. Phones get arrows on screen.</td>
+<td align="center" width="33%"><img src="docs/how5.webp" width="250" alt="5. Go inside"><br><b>5. Go inside</b><br>Cathedrals, mosques, temples and palaces have grand halls.</td>
+<td align="center" width="33%"><img src="docs/how6.webp" width="250" alt="6. Find Pip"><br><b>6. Find Pip</b><br>A small yellow bird hides in every place. Tap it to mark your passport.</td>
+</tr>
+</table>
+
+## Fill your passport
+
+Every place you visit adds a stamp, and stamps raise your rank.
+
+| Stamps | Rank |
+|---:|:---|
+| 0 | Dreamer |
+| 1 | First flight |
+| 10 | Explorer |
+| 30 | Globetrotter |
+| 75 | Navigator |
+| 150 | Captain |
+| 300 | Legend |
+| 503 | Seen it all |
+
+![The painted world map](docs/map.jpg)
 
 ## Run it on your computer
 
@@ -43,9 +83,14 @@ Then open http://localhost:3000.
 
 ## Put it online
 
+<details>
+<summary>Publishing with GitHub Pages</summary>
+
 In **Settings**, then **Pages**, set **Source** to **GitHub Actions**. Every push to `main` then tests, builds and publishes the site. You can also start it by hand from the **Actions** tab.
 
 If you prefer **Deploy from a branch** (`main`, `/ (root)`), GitHub shows the `index.html` in the project root instead. Run `npm run build` and commit that file after each change.
+
+</details>
 
 ## Add a place
 
@@ -70,6 +115,9 @@ The model types are the functions in `src/built.js` and `src/wild.js`.
 
 ## How it works
 
+<details>
+<summary>What each file does</summary>
+
 | File | Job |
 |---|---|
 | `src/places.txt` | The 503 places |
@@ -85,6 +133,8 @@ The model types are the functions in `src/built.js` and `src/wild.js`.
 It is built with [three.js](https://threejs.org) and custom shaders, and bundled with [esbuild](https://esbuild.github.io). There are no image or 3D model files in the app.
 
 Passport stamps are saved in the visitor's browser. When the page runs as a Claude artifact, they are saved to that person's private storage there instead.
+
+</details>
 
 ## Good to know
 

@@ -9,7 +9,7 @@ const dp = (r, e) => { if (r.length < 3) return r; const [a, b] = [r[0], r.at(-1
 const out = polys.flatMap(unwrap).map(p => p.filter((r, i) => area(r) > (i ? .3 : .012)).map(r => dp(r, .035).map(q => [+q[0].toFixed(2), +q[1].toFixed(2)])).filter(r => r.length > 3)).filter(p => p.length);
 W('src/land.json', JSON.stringify(out)); console.log('polys', out.length, 'pts', out.flat(2).length);
 const r = await build({ entryPoints: ['src/main.js'], bundle: true, minify: true, format: 'iife', write: false, loader: { '.txt': 'text' } });
-mkdirSync('dist', { recursive: true }); W('dist/window-seat.html', R('src/page.html', 'utf8').replace('<body class="map">', '') + '<script>document.body.className="map"</script><script>' + r.outputFiles[0].text.replaceAll('</script', '<\\/script') + '</script>\n');
+mkdirSync('dist', { recursive: true }); W('dist/window-seat.html', R('src/page.html', 'utf8').replace('<body class="map">', '') + '<script>document.body.className="title"</script><script>' + r.outputFiles[0].text.replaceAll('</script', '<\\/script') + '</script>\n');
 const full = '<!doctype html><html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>[hidden]{display:none!important}</style>' + R('dist/window-seat.html', 'utf8');
 // the copy in the project root is the one GitHub Pages shows
 for (const f of ['dist/index.html', 'index.html']) W(f, full);

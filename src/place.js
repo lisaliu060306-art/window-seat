@@ -91,6 +91,7 @@ export function build(pl) { if (inside) leaveHall(); if (hallNow) { hallNow.g.tr
 const ray = new THREE.Raycaster(), dn = new THREE.Vector3(0, -1, 0);
 export function ground(x, z, from) { ray.set(new THREE.Vector3(x, from, z), dn); ray.far = from + 20; const h = ray.intersectObjects(solids, false)[0]; return h ? h.point.y : null; }
 export function hitPip(nx, ny) { if (inside) return false; ray.setFromCamera(new THREE.Vector2(nx, ny), cam); ray.far = 200; if (!pip) return false; const b = new THREE.Box3().setFromObject(pip).expandByScalar(.12); if (!ray.ray.intersectsBox(b)) return false; const p = b.getCenter(new THREE.Vector3()), h = ray.intersectObjects(solids, false)[0]; return !h || h.distance > ray.ray.origin.distanceTo(p) - .9; }
+export function lookPip() { const q = pip.position, a = Math.atan2(q.x, q.z + 3) * .5 + .2; walking = false; goal = { az: a, el: .16, d: 3.4, t: V3(q.x, q.y + .3, q.z) }; view = { ...goal, t: goal.t.clone(), d: 8, el: .3, az: a - .5 }; }
 export const hop = () => { pip.userData.hop = 1; };
 
 // camera: guided views or walking
