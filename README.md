@@ -43,9 +43,9 @@ Then open http://localhost:3000.
 
 ## Put it online
 
-GitHub Pages shows the `index.html` in the project root. In **Settings**, then **Pages**, set **Source** to **Deploy from a branch**, with `main` and `/ (root)`.
+In **Settings**, then **Pages**, set **Source** to **GitHub Actions**. Every push to `main` then tests, builds and publishes the site. You can also start it by hand from the **Actions** tab.
 
-After changing anything in `src/`, run `npm run build` and commit the new `index.html` along with your changes. The site updates a minute or two after you push.
+If you prefer **Deploy from a branch** (`main`, `/ (root)`), GitHub shows the `index.html` in the project root instead. Run `npm run build` and commit that file after each change.
 
 ## Add a place
 
